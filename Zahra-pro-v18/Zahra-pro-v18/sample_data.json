@@ -1,0 +1,7561 @@
+{
+  "version": "1.0.0",
+  "timestamp": "2026-02-23T07:16:10.701Z",
+  "settings": {
+    "riskDebtThreshold": 200,
+    "riskAbsenceThreshold": 3,
+    "attendanceAlertThreshold": 70,
+    "expiringSoonDays": 5
+  },
+  "groups": [
+    {
+      "id": "g1",
+      "name": "مجموعة الأحد والأربعاء - فيزياء 1ث",
+      "grade": "الصف الأول الثانوي",
+      "subject": "فيزياء",
+      "days": "الأحد، الأربعاء",
+      "time": "16:00",
+      "location": "سنتر الفيروز",
+      "maxStudents": 20
+    },
+    {
+      "id": "g2",
+      "name": "مجموعة الاثنين والخميس - كيمياء 2ث",
+      "grade": "الصف الثاني الثانوي",
+      "subject": "كيمياء",
+      "days": "الاثنين، الخميس",
+      "time": "18:00",
+      "location": "سنتر النور",
+      "maxStudents": 15
+    },
+    {
+      "id": "g3",
+      "name": "مجموعة السبت والثلاثاء - أحياء 3ث",
+      "grade": "الصف الثالث الثانوي",
+      "subject": "أحياء",
+      "days": "السبت، الثلاثاء",
+      "time": "14:00",
+      "location": "سنتر الأمل",
+      "maxStudents": 25
+    },
+    {
+      "id": "g4",
+      "name": "مجموعة الجمعة - علوم 3ع",
+      "grade": "الصف الثالث الإعدادي",
+      "subject": "علوم",
+      "days": "الجمعة",
+      "time": "10:00",
+      "location": "سنتر الفيروز",
+      "maxStudents": 20
+    }
+  ],
+  "students": [
+    {
+      "id": "s1",
+      "name": "أحمد محمد علي",
+      "phone": "01061053512",
+      "parentPhone": "01192927840",
+      "grade": "الصف الأول الثانوي",
+      "groupId": "g1",
+      "subject": "فيزياء",
+      "joinedAt": "2025-11-01",
+      "notes": ""
+    },
+    {
+      "id": "s2",
+      "name": "سارة أحمد محمود",
+      "phone": "01054361913",
+      "parentPhone": "01112369008",
+      "grade": "الصف الثاني الثانوي",
+      "groupId": "g2",
+      "subject": "كيمياء",
+      "joinedAt": "2025-11-01",
+      "notes": ""
+    },
+    {
+      "id": "s3",
+      "name": "محمود حسن إبراهيم",
+      "phone": "01073807432",
+      "parentPhone": "01122482770",
+      "grade": "الصف الثالث الثانوي",
+      "groupId": "g3",
+      "subject": "أحياء",
+      "joinedAt": "2025-11-01",
+      "notes": ""
+    },
+    {
+      "id": "s4",
+      "name": "يوسف كمال الدين",
+      "phone": "01049338714",
+      "parentPhone": "01138824489",
+      "grade": "الصف الثالث الإعدادي",
+      "groupId": "g4",
+      "subject": "علوم",
+      "joinedAt": "2025-11-01",
+      "notes": ""
+    },
+    {
+      "id": "s5",
+      "name": "مريم إبراهيم السيد",
+      "phone": "01069214727",
+      "parentPhone": "01158119885",
+      "grade": "الصف الأول الثانوي",
+      "groupId": "g1",
+      "subject": "فيزياء",
+      "joinedAt": "2025-11-01",
+      "notes": ""
+    },
+    {
+      "id": "s6",
+      "name": "عمر خالد عبد الله",
+      "phone": "01041285881",
+      "parentPhone": "01175436602",
+      "grade": "الصف الثاني الثانوي",
+      "groupId": "g2",
+      "subject": "كيمياء",
+      "joinedAt": "2025-11-01",
+      "notes": ""
+    },
+    {
+      "id": "s7",
+      "name": "هدى مصطفى كامل",
+      "phone": "01074566353",
+      "parentPhone": "01132762537",
+      "grade": "الصف الثالث الثانوي",
+      "groupId": "g3",
+      "subject": "أحياء",
+      "joinedAt": "2025-11-01",
+      "notes": ""
+    },
+    {
+      "id": "s8",
+      "name": "علي عبد الرحمن",
+      "phone": "01062803236",
+      "parentPhone": "01185256057",
+      "grade": "الصف الثالث الإعدادي",
+      "groupId": "g4",
+      "subject": "علوم",
+      "joinedAt": "2025-11-01",
+      "notes": ""
+    },
+    {
+      "id": "s9",
+      "name": "فاطمة الزهراء",
+      "phone": "01075023784",
+      "parentPhone": "01174249643",
+      "grade": "الصف الأول الثانوي",
+      "groupId": "g1",
+      "subject": "فيزياء",
+      "joinedAt": "2025-11-01",
+      "notes": ""
+    },
+    {
+      "id": "s10",
+      "name": "كريم حسن",
+      "phone": "01099573699",
+      "parentPhone": "01182799696",
+      "grade": "الصف الثاني الثانوي",
+      "groupId": "g2",
+      "subject": "كيمياء",
+      "joinedAt": "2025-11-01",
+      "notes": ""
+    },
+    {
+      "id": "s11",
+      "name": "نور الدين محمود",
+      "phone": "01012881295",
+      "parentPhone": "01138045440",
+      "grade": "الصف الثالث الثانوي",
+      "groupId": "g3",
+      "subject": "أحياء",
+      "joinedAt": "2025-11-01",
+      "notes": ""
+    },
+    {
+      "id": "s12",
+      "name": "ياسمين طارق",
+      "phone": "01072732212",
+      "parentPhone": "01122684347",
+      "grade": "الصف الثالث الإعدادي",
+      "groupId": "g4",
+      "subject": "علوم",
+      "joinedAt": "2025-11-01",
+      "notes": ""
+    },
+    {
+      "id": "s13",
+      "name": "طارق سعيد",
+      "phone": "01053044325",
+      "parentPhone": "01180091149",
+      "grade": "الصف الأول الثانوي",
+      "groupId": "g1",
+      "subject": "فيزياء",
+      "joinedAt": "2025-11-01",
+      "notes": ""
+    },
+    {
+      "id": "s14",
+      "name": "حبيبة هشام",
+      "phone": "01057850482",
+      "parentPhone": "01164485587",
+      "grade": "الصف الثاني الثانوي",
+      "groupId": "g2",
+      "subject": "كيمياء",
+      "joinedAt": "2025-11-01",
+      "notes": ""
+    },
+    {
+      "id": "s15",
+      "name": "زياد طارق",
+      "phone": "01017409162",
+      "parentPhone": "01194241075",
+      "grade": "الصف الثالث الثانوي",
+      "groupId": "g3",
+      "subject": "أحياء",
+      "joinedAt": "2025-11-01",
+      "notes": ""
+    },
+    {
+      "id": "s16",
+      "name": "سلمى أحمد",
+      "phone": "01080229804",
+      "parentPhone": "01197853490",
+      "grade": "الصف الثالث الإعدادي",
+      "groupId": "g4",
+      "subject": "علوم",
+      "joinedAt": "2025-11-01",
+      "notes": ""
+    },
+    {
+      "id": "s17",
+      "name": "عبد الله محمود",
+      "phone": "01097744270",
+      "parentPhone": "01167863806",
+      "grade": "الصف الأول الثانوي",
+      "groupId": "g1",
+      "subject": "فيزياء",
+      "joinedAt": "2025-11-01",
+      "notes": ""
+    },
+    {
+      "id": "s18",
+      "name": "رنا وليد",
+      "phone": "01056860357",
+      "parentPhone": "01112571403",
+      "grade": "الصف الثاني الثانوي",
+      "groupId": "g2",
+      "subject": "كيمياء",
+      "joinedAt": "2025-11-01",
+      "notes": ""
+    },
+    {
+      "id": "s19",
+      "name": "مازن عمرو",
+      "phone": "01015225088",
+      "parentPhone": "01163077328",
+      "grade": "الصف الثالث الثانوي",
+      "groupId": "g3",
+      "subject": "أحياء",
+      "joinedAt": "2025-11-01",
+      "notes": ""
+    },
+    {
+      "id": "s20",
+      "name": "ليلى مصطفى",
+      "phone": "01058060175",
+      "parentPhone": "01165180898",
+      "grade": "الصف الثالث الإعدادي",
+      "groupId": "g4",
+      "subject": "علوم",
+      "joinedAt": "2025-11-01",
+      "notes": ""
+    },
+    {
+      "id": "s21",
+      "name": "خالد عبد الرحمن",
+      "phone": "01050312103",
+      "parentPhone": "01166145259",
+      "grade": "الصف الأول الثانوي",
+      "groupId": "g1",
+      "subject": "فيزياء",
+      "joinedAt": "2025-11-01",
+      "notes": ""
+    },
+    {
+      "id": "s22",
+      "name": "مصطفى كامل",
+      "phone": "01042403356",
+      "parentPhone": "01130492430",
+      "grade": "الصف الثاني الثانوي",
+      "groupId": "g2",
+      "subject": "كيمياء",
+      "joinedAt": "2025-11-01",
+      "notes": ""
+    },
+    {
+      "id": "s23",
+      "name": "زينب محمد",
+      "phone": "01051043613",
+      "parentPhone": "01195629005",
+      "grade": "الصف الثالث الثانوي",
+      "groupId": "g3",
+      "subject": "أحياء",
+      "joinedAt": "2025-11-01",
+      "notes": ""
+    },
+    {
+      "id": "s24",
+      "name": "آية محمود",
+      "phone": "01054500668",
+      "parentPhone": "01125820877",
+      "grade": "الصف الثالث الإعدادي",
+      "groupId": "g4",
+      "subject": "علوم",
+      "joinedAt": "2025-11-01",
+      "notes": ""
+    },
+    {
+      "id": "s25",
+      "name": "عمر الفاروق",
+      "phone": "01016567530",
+      "parentPhone": "01117595953",
+      "grade": "الصف الأول الثانوي",
+      "groupId": "g1",
+      "subject": "فيزياء",
+      "joinedAt": "2025-11-01",
+      "notes": ""
+    },
+    {
+      "id": "s26",
+      "name": "عبد الرحمن السيد",
+      "phone": "01011879949",
+      "parentPhone": "01159555352",
+      "grade": "الصف الثاني الثانوي",
+      "groupId": "g2",
+      "subject": "كيمياء",
+      "joinedAt": "2025-11-01",
+      "notes": ""
+    },
+    {
+      "id": "s27",
+      "name": "محمد طارق",
+      "phone": "01085848551",
+      "parentPhone": "01138292778",
+      "grade": "الصف الثالث الثانوي",
+      "groupId": "g3",
+      "subject": "أحياء",
+      "joinedAt": "2025-11-01",
+      "notes": ""
+    },
+    {
+      "id": "s28",
+      "name": "ياسين أحمد",
+      "phone": "01082133755",
+      "parentPhone": "01112176790",
+      "grade": "الصف الثالث الإعدادي",
+      "groupId": "g4",
+      "subject": "علوم",
+      "joinedAt": "2025-11-01",
+      "notes": ""
+    },
+    {
+      "id": "s29",
+      "name": "محمود عبد الله",
+      "phone": "01053052037",
+      "parentPhone": "01196380718",
+      "grade": "الصف الأول الثانوي",
+      "groupId": "g1",
+      "subject": "فيزياء",
+      "joinedAt": "2025-11-01",
+      "notes": ""
+    },
+    {
+      "id": "s30",
+      "name": "سيف الدين",
+      "phone": "01059679982",
+      "parentPhone": "01151588048",
+      "grade": "الصف الثاني الثانوي",
+      "groupId": "g2",
+      "subject": "كيمياء",
+      "joinedAt": "2025-11-01",
+      "notes": ""
+    }
+  ],
+  "subscriptions": [
+    {
+      "id": "nndhji6",
+      "studentId": "s1",
+      "startDate": "2025-11-01",
+      "endDate": "2025-12-01",
+      "totalAmount": 200,
+      "paidAmount": 0,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "tltjgi9",
+          "date": "2025-11-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "2v47d1m",
+      "studentId": "s1",
+      "startDate": "2025-12-01",
+      "endDate": "2026-01-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "8pzy39a",
+          "date": "2025-12-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "tqg0cp2",
+      "studentId": "s1",
+      "startDate": "2026-01-01",
+      "endDate": "2026-02-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "3jhvjen",
+          "date": "2026-01-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "lwejy2c",
+      "studentId": "s1",
+      "startDate": "2026-02-01",
+      "endDate": "2026-03-01",
+      "totalAmount": 200,
+      "paidAmount": 100,
+      "isActive": true,
+      "logs": [
+        {
+          "id": "79oal9w",
+          "date": "2026-02-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "i7cuazd",
+      "studentId": "s2",
+      "startDate": "2025-11-01",
+      "endDate": "2025-12-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "1wvx4zg",
+          "date": "2025-11-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "y7tzcx8",
+      "studentId": "s2",
+      "startDate": "2025-12-01",
+      "endDate": "2026-01-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "fgtbgih",
+          "date": "2025-12-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "ox2ru5z",
+      "studentId": "s2",
+      "startDate": "2026-01-01",
+      "endDate": "2026-02-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "y3si6x5",
+          "date": "2026-01-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "v7d3n54",
+      "studentId": "s2",
+      "startDate": "2026-02-01",
+      "endDate": "2026-03-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": true,
+      "logs": [
+        {
+          "id": "46uynlh",
+          "date": "2026-02-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "t9i52xf",
+      "studentId": "s3",
+      "startDate": "2025-11-01",
+      "endDate": "2025-12-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "fl0a7oi",
+          "date": "2025-11-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "k2jwbb6",
+      "studentId": "s3",
+      "startDate": "2025-12-01",
+      "endDate": "2026-01-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "k7lmidi",
+          "date": "2025-12-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "jk9t8az",
+      "studentId": "s3",
+      "startDate": "2026-01-01",
+      "endDate": "2026-02-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "8qiu1rh",
+          "date": "2026-01-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "2p8ovpj",
+      "studentId": "s3",
+      "startDate": "2026-02-01",
+      "endDate": "2026-03-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": true,
+      "logs": [
+        {
+          "id": "rwi8b29",
+          "date": "2026-02-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "kum1jdf",
+      "studentId": "s4",
+      "startDate": "2025-11-01",
+      "endDate": "2025-12-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "sbkodoq",
+          "date": "2025-11-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "u4358eo",
+      "studentId": "s4",
+      "startDate": "2025-12-01",
+      "endDate": "2026-01-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "uvqx3i7",
+          "date": "2025-12-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "87y9aly",
+      "studentId": "s4",
+      "startDate": "2026-01-01",
+      "endDate": "2026-02-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "v7gccxb",
+          "date": "2026-01-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "ke8awi1",
+      "studentId": "s4",
+      "startDate": "2026-02-01",
+      "endDate": "2026-03-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": true,
+      "logs": [
+        {
+          "id": "6k3ntp2",
+          "date": "2026-02-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "kijqd33",
+      "studentId": "s5",
+      "startDate": "2025-11-01",
+      "endDate": "2025-12-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "7cr2yrt",
+          "date": "2025-11-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "p6qs5na",
+      "studentId": "s5",
+      "startDate": "2025-12-01",
+      "endDate": "2026-01-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "fpm58ex",
+          "date": "2025-12-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "sspciuj",
+      "studentId": "s5",
+      "startDate": "2026-01-01",
+      "endDate": "2026-02-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "39kp4tw",
+          "date": "2026-01-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "mfriu4z",
+      "studentId": "s5",
+      "startDate": "2026-02-01",
+      "endDate": "2026-03-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": true,
+      "logs": [
+        {
+          "id": "73zo7dj",
+          "date": "2026-02-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "h5kh520",
+      "studentId": "s6",
+      "startDate": "2025-11-01",
+      "endDate": "2025-12-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "qzhgl99",
+          "date": "2025-11-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "93u0k7w",
+      "studentId": "s6",
+      "startDate": "2025-12-01",
+      "endDate": "2026-01-01",
+      "totalAmount": 200,
+      "paidAmount": 0,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "h5cmcvv",
+          "date": "2025-12-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "6e7a0tn",
+      "studentId": "s6",
+      "startDate": "2026-01-01",
+      "endDate": "2026-02-01",
+      "totalAmount": 200,
+      "paidAmount": 0,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "p4kw4vy",
+          "date": "2026-01-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "3mxeg76",
+      "studentId": "s6",
+      "startDate": "2026-02-01",
+      "endDate": "2026-03-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": true,
+      "logs": [
+        {
+          "id": "ix84cwe",
+          "date": "2026-02-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "5sq8fzz",
+      "studentId": "s7",
+      "startDate": "2025-11-01",
+      "endDate": "2025-12-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "08s2jis",
+          "date": "2025-11-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "rlzr19n",
+      "studentId": "s7",
+      "startDate": "2025-12-01",
+      "endDate": "2026-01-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "7o2c44x",
+          "date": "2025-12-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "v9oykrg",
+      "studentId": "s7",
+      "startDate": "2026-01-01",
+      "endDate": "2026-02-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "j9on0ll",
+          "date": "2026-01-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "uhlq8yz",
+      "studentId": "s7",
+      "startDate": "2026-02-01",
+      "endDate": "2026-03-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": true,
+      "logs": [
+        {
+          "id": "j0vgr7g",
+          "date": "2026-02-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "vhpzd3f",
+      "studentId": "s8",
+      "startDate": "2025-11-01",
+      "endDate": "2025-12-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "p8cmdel",
+          "date": "2025-11-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "bgosopv",
+      "studentId": "s8",
+      "startDate": "2025-12-01",
+      "endDate": "2026-01-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "rbvwckl",
+          "date": "2025-12-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "o0ota91",
+      "studentId": "s8",
+      "startDate": "2026-01-01",
+      "endDate": "2026-02-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "02q2bw2",
+          "date": "2026-01-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "45pqcc2",
+      "studentId": "s8",
+      "startDate": "2026-02-01",
+      "endDate": "2026-03-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": true,
+      "logs": [
+        {
+          "id": "zs6v2io",
+          "date": "2026-02-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "lt0v5cs",
+      "studentId": "s9",
+      "startDate": "2025-11-01",
+      "endDate": "2025-12-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "ydy83tm",
+          "date": "2025-11-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "man806f",
+      "studentId": "s9",
+      "startDate": "2025-12-01",
+      "endDate": "2026-01-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "rh52o6a",
+          "date": "2025-12-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "o51421i",
+      "studentId": "s9",
+      "startDate": "2026-01-01",
+      "endDate": "2026-02-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "g4ftteo",
+          "date": "2026-01-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "o0s2xuh",
+      "studentId": "s9",
+      "startDate": "2026-02-01",
+      "endDate": "2026-03-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": true,
+      "logs": [
+        {
+          "id": "n6yosc5",
+          "date": "2026-02-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "cjdufcs",
+      "studentId": "s10",
+      "startDate": "2025-11-01",
+      "endDate": "2025-12-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "o0aeub3",
+          "date": "2025-11-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "5f1x13d",
+      "studentId": "s10",
+      "startDate": "2025-12-01",
+      "endDate": "2026-01-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "bxmynmg",
+          "date": "2025-12-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "x9jugwj",
+      "studentId": "s10",
+      "startDate": "2026-01-01",
+      "endDate": "2026-02-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "qe16c0k",
+          "date": "2026-01-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "30kyj1h",
+      "studentId": "s10",
+      "startDate": "2026-02-01",
+      "endDate": "2026-03-01",
+      "totalAmount": 200,
+      "paidAmount": 100,
+      "isActive": true,
+      "logs": [
+        {
+          "id": "l69zwtt",
+          "date": "2026-02-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "ltvbgzv",
+      "studentId": "s11",
+      "startDate": "2025-11-01",
+      "endDate": "2025-12-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "9w5pzbs",
+          "date": "2025-11-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "dlye4mu",
+      "studentId": "s11",
+      "startDate": "2025-12-01",
+      "endDate": "2026-01-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "6030mhw",
+          "date": "2025-12-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "drpwmn1",
+      "studentId": "s11",
+      "startDate": "2026-01-01",
+      "endDate": "2026-02-01",
+      "totalAmount": 200,
+      "paidAmount": 100,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "okm1oin",
+          "date": "2026-01-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "hmw4la1",
+      "studentId": "s11",
+      "startDate": "2026-02-01",
+      "endDate": "2026-03-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": true,
+      "logs": [
+        {
+          "id": "p7wj79k",
+          "date": "2026-02-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "y5tiiyu",
+      "studentId": "s12",
+      "startDate": "2025-11-01",
+      "endDate": "2025-12-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "ipv9zdu",
+          "date": "2025-11-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "gmsq9ro",
+      "studentId": "s12",
+      "startDate": "2025-12-01",
+      "endDate": "2026-01-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "z28x29o",
+          "date": "2025-12-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "p02gxk8",
+      "studentId": "s12",
+      "startDate": "2026-01-01",
+      "endDate": "2026-02-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "vvi2qz5",
+          "date": "2026-01-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "6zgcgyy",
+      "studentId": "s12",
+      "startDate": "2026-02-01",
+      "endDate": "2026-03-01",
+      "totalAmount": 200,
+      "paidAmount": 0,
+      "isActive": true,
+      "logs": [
+        {
+          "id": "s3nz6qe",
+          "date": "2026-02-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "g00vg3i",
+      "studentId": "s13",
+      "startDate": "2025-11-01",
+      "endDate": "2025-12-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "pazj6gr",
+          "date": "2025-11-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "riph8pk",
+      "studentId": "s13",
+      "startDate": "2025-12-01",
+      "endDate": "2026-01-01",
+      "totalAmount": 200,
+      "paidAmount": 0,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "yo638l8",
+          "date": "2025-12-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "40m1eka",
+      "studentId": "s13",
+      "startDate": "2026-01-01",
+      "endDate": "2026-02-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "skr49a0",
+          "date": "2026-01-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "j7o5oeo",
+      "studentId": "s13",
+      "startDate": "2026-02-01",
+      "endDate": "2026-03-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": true,
+      "logs": [
+        {
+          "id": "hmqah3c",
+          "date": "2026-02-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "zw8kb7x",
+      "studentId": "s14",
+      "startDate": "2025-11-01",
+      "endDate": "2025-12-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "jpkjcma",
+          "date": "2025-11-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "3uek0eo",
+      "studentId": "s14",
+      "startDate": "2025-12-01",
+      "endDate": "2026-01-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "hitcwu3",
+          "date": "2025-12-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "5hv90nc",
+      "studentId": "s14",
+      "startDate": "2026-01-01",
+      "endDate": "2026-02-01",
+      "totalAmount": 200,
+      "paidAmount": 0,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "r77trgx",
+          "date": "2026-01-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "jvarbgl",
+      "studentId": "s14",
+      "startDate": "2026-02-01",
+      "endDate": "2026-03-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": true,
+      "logs": [
+        {
+          "id": "uir0rcz",
+          "date": "2026-02-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "f0acr1r",
+      "studentId": "s15",
+      "startDate": "2025-11-01",
+      "endDate": "2025-12-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "97fx9it",
+          "date": "2025-11-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "ws4qdd6",
+      "studentId": "s15",
+      "startDate": "2025-12-01",
+      "endDate": "2026-01-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "fwmdw07",
+          "date": "2025-12-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "l1pylhq",
+      "studentId": "s15",
+      "startDate": "2026-01-01",
+      "endDate": "2026-02-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "z0pgzjr",
+          "date": "2026-01-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "eka08ey",
+      "studentId": "s15",
+      "startDate": "2026-02-01",
+      "endDate": "2026-03-01",
+      "totalAmount": 200,
+      "paidAmount": 100,
+      "isActive": true,
+      "logs": [
+        {
+          "id": "n0ojj1o",
+          "date": "2026-02-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "o2il0mh",
+      "studentId": "s16",
+      "startDate": "2025-11-01",
+      "endDate": "2025-12-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "m3d689b",
+          "date": "2025-11-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "cmr9sh1",
+      "studentId": "s16",
+      "startDate": "2025-12-01",
+      "endDate": "2026-01-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "p8dbqjy",
+          "date": "2025-12-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "gxhgoya",
+      "studentId": "s16",
+      "startDate": "2026-01-01",
+      "endDate": "2026-02-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "acl6k9t",
+          "date": "2026-01-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "lcj9g5w",
+      "studentId": "s16",
+      "startDate": "2026-02-01",
+      "endDate": "2026-03-01",
+      "totalAmount": 200,
+      "paidAmount": 100,
+      "isActive": true,
+      "logs": [
+        {
+          "id": "rltizxq",
+          "date": "2026-02-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "zknbauf",
+      "studentId": "s17",
+      "startDate": "2025-11-01",
+      "endDate": "2025-12-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "lu5kr3z",
+          "date": "2025-11-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "i56t5qt",
+      "studentId": "s17",
+      "startDate": "2025-12-01",
+      "endDate": "2026-01-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "g0sth0y",
+          "date": "2025-12-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "gu36gvh",
+      "studentId": "s17",
+      "startDate": "2026-01-01",
+      "endDate": "2026-02-01",
+      "totalAmount": 200,
+      "paidAmount": 0,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "rbi62es",
+          "date": "2026-01-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "8xqbhn5",
+      "studentId": "s17",
+      "startDate": "2026-02-01",
+      "endDate": "2026-03-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": true,
+      "logs": [
+        {
+          "id": "eoovhny",
+          "date": "2026-02-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "o1pc5sq",
+      "studentId": "s18",
+      "startDate": "2025-11-01",
+      "endDate": "2025-12-01",
+      "totalAmount": 200,
+      "paidAmount": 0,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "zuk16lb",
+          "date": "2025-11-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "wo0klpx",
+      "studentId": "s18",
+      "startDate": "2025-12-01",
+      "endDate": "2026-01-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "adbj76t",
+          "date": "2025-12-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "s2ac3qd",
+      "studentId": "s18",
+      "startDate": "2026-01-01",
+      "endDate": "2026-02-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "4rxuu0r",
+          "date": "2026-01-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "5waakf5",
+      "studentId": "s18",
+      "startDate": "2026-02-01",
+      "endDate": "2026-03-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": true,
+      "logs": [
+        {
+          "id": "m8z8l14",
+          "date": "2026-02-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "6rysm1z",
+      "studentId": "s19",
+      "startDate": "2025-11-01",
+      "endDate": "2025-12-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "2sgmoyc",
+          "date": "2025-11-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "92azxp6",
+      "studentId": "s19",
+      "startDate": "2025-12-01",
+      "endDate": "2026-01-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "9x52wkv",
+          "date": "2025-12-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "72wn2pa",
+      "studentId": "s19",
+      "startDate": "2026-01-01",
+      "endDate": "2026-02-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "ftt0j5e",
+          "date": "2026-01-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "f1b28ad",
+      "studentId": "s19",
+      "startDate": "2026-02-01",
+      "endDate": "2026-03-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": true,
+      "logs": [
+        {
+          "id": "1lvwmqi",
+          "date": "2026-02-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "lbbsn0x",
+      "studentId": "s20",
+      "startDate": "2025-11-01",
+      "endDate": "2025-12-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "ji5lp9a",
+          "date": "2025-11-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "spqziu5",
+      "studentId": "s20",
+      "startDate": "2025-12-01",
+      "endDate": "2026-01-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "c8jx5ke",
+          "date": "2025-12-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "8xfrut1",
+      "studentId": "s20",
+      "startDate": "2026-01-01",
+      "endDate": "2026-02-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "r4byz9e",
+          "date": "2026-01-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "ug81p80",
+      "studentId": "s20",
+      "startDate": "2026-02-01",
+      "endDate": "2026-03-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": true,
+      "logs": [
+        {
+          "id": "iq4or10",
+          "date": "2026-02-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "m3a2nhd",
+      "studentId": "s21",
+      "startDate": "2025-11-01",
+      "endDate": "2025-12-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "ukxri5r",
+          "date": "2025-11-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "3ycut8w",
+      "studentId": "s21",
+      "startDate": "2025-12-01",
+      "endDate": "2026-01-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "tkoto6i",
+          "date": "2025-12-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "wtgzic8",
+      "studentId": "s21",
+      "startDate": "2026-01-01",
+      "endDate": "2026-02-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "njmvknd",
+          "date": "2026-01-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "vglckl5",
+      "studentId": "s21",
+      "startDate": "2026-02-01",
+      "endDate": "2026-03-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": true,
+      "logs": [
+        {
+          "id": "is982ez",
+          "date": "2026-02-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "j8sq726",
+      "studentId": "s22",
+      "startDate": "2025-11-01",
+      "endDate": "2025-12-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "8l1ca9v",
+          "date": "2025-11-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "vxmqp3z",
+      "studentId": "s22",
+      "startDate": "2025-12-01",
+      "endDate": "2026-01-01",
+      "totalAmount": 200,
+      "paidAmount": 100,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "20o4two",
+          "date": "2025-12-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "k2vzj16",
+      "studentId": "s22",
+      "startDate": "2026-01-01",
+      "endDate": "2026-02-01",
+      "totalAmount": 200,
+      "paidAmount": 100,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "s0okqp2",
+          "date": "2026-01-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "t060lde",
+      "studentId": "s22",
+      "startDate": "2026-02-01",
+      "endDate": "2026-03-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": true,
+      "logs": [
+        {
+          "id": "ph0m8ec",
+          "date": "2026-02-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "elzutd2",
+      "studentId": "s23",
+      "startDate": "2025-11-01",
+      "endDate": "2025-12-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "6i387f3",
+          "date": "2025-11-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "oyb735b",
+      "studentId": "s23",
+      "startDate": "2025-12-01",
+      "endDate": "2026-01-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "9uua8fl",
+          "date": "2025-12-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "nnaono4",
+      "studentId": "s23",
+      "startDate": "2026-01-01",
+      "endDate": "2026-02-01",
+      "totalAmount": 200,
+      "paidAmount": 100,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "0tzckbk",
+          "date": "2026-01-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "thl1mhk",
+      "studentId": "s23",
+      "startDate": "2026-02-01",
+      "endDate": "2026-03-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": true,
+      "logs": [
+        {
+          "id": "15kz58u",
+          "date": "2026-02-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "f6pjc2e",
+      "studentId": "s24",
+      "startDate": "2025-11-01",
+      "endDate": "2025-12-01",
+      "totalAmount": 200,
+      "paidAmount": 0,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "o0vqgha",
+          "date": "2025-11-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "9vb8rq7",
+      "studentId": "s24",
+      "startDate": "2025-12-01",
+      "endDate": "2026-01-01",
+      "totalAmount": 200,
+      "paidAmount": 0,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "bqsa72g",
+          "date": "2025-12-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "ha1kesj",
+      "studentId": "s24",
+      "startDate": "2026-01-01",
+      "endDate": "2026-02-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "62l075i",
+          "date": "2026-01-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "tfeqjhi",
+      "studentId": "s24",
+      "startDate": "2026-02-01",
+      "endDate": "2026-03-01",
+      "totalAmount": 200,
+      "paidAmount": 0,
+      "isActive": true,
+      "logs": [
+        {
+          "id": "ybs5qpd",
+          "date": "2026-02-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "dr4b7fo",
+      "studentId": "s25",
+      "startDate": "2025-11-01",
+      "endDate": "2025-12-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "kcqf7gq",
+          "date": "2025-11-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "55q91ge",
+      "studentId": "s25",
+      "startDate": "2025-12-01",
+      "endDate": "2026-01-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "tobg99s",
+          "date": "2025-12-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "wyjne70",
+      "studentId": "s25",
+      "startDate": "2026-01-01",
+      "endDate": "2026-02-01",
+      "totalAmount": 200,
+      "paidAmount": 100,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "23mrrcm",
+          "date": "2026-01-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "s8zhow7",
+      "studentId": "s25",
+      "startDate": "2026-02-01",
+      "endDate": "2026-03-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": true,
+      "logs": [
+        {
+          "id": "ycjfxul",
+          "date": "2026-02-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "tqwgtwx",
+      "studentId": "s26",
+      "startDate": "2025-11-01",
+      "endDate": "2025-12-01",
+      "totalAmount": 200,
+      "paidAmount": 0,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "wj77jny",
+          "date": "2025-11-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "l9ldtag",
+      "studentId": "s26",
+      "startDate": "2025-12-01",
+      "endDate": "2026-01-01",
+      "totalAmount": 200,
+      "paidAmount": 100,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "iklbgcx",
+          "date": "2025-12-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "gm99hxj",
+      "studentId": "s26",
+      "startDate": "2026-01-01",
+      "endDate": "2026-02-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "qmc0cxm",
+          "date": "2026-01-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "3fq2p9j",
+      "studentId": "s26",
+      "startDate": "2026-02-01",
+      "endDate": "2026-03-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": true,
+      "logs": [
+        {
+          "id": "robdudj",
+          "date": "2026-02-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "6wsg960",
+      "studentId": "s27",
+      "startDate": "2025-11-01",
+      "endDate": "2025-12-01",
+      "totalAmount": 200,
+      "paidAmount": 100,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "pmuz1ca",
+          "date": "2025-11-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "n189dcf",
+      "studentId": "s27",
+      "startDate": "2025-12-01",
+      "endDate": "2026-01-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "2d45njm",
+          "date": "2025-12-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "l6f8dku",
+      "studentId": "s27",
+      "startDate": "2026-01-01",
+      "endDate": "2026-02-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "bug020b",
+          "date": "2026-01-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "3yktjom",
+      "studentId": "s27",
+      "startDate": "2026-02-01",
+      "endDate": "2026-03-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": true,
+      "logs": [
+        {
+          "id": "2zvquiz",
+          "date": "2026-02-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "85j2vg6",
+      "studentId": "s28",
+      "startDate": "2025-11-01",
+      "endDate": "2025-12-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "dfxx6fb",
+          "date": "2025-11-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "c1zeo2f",
+      "studentId": "s28",
+      "startDate": "2025-12-01",
+      "endDate": "2026-01-01",
+      "totalAmount": 200,
+      "paidAmount": 100,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "xn7rylj",
+          "date": "2025-12-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "d08rzt8",
+      "studentId": "s28",
+      "startDate": "2026-01-01",
+      "endDate": "2026-02-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "wp8bzi2",
+          "date": "2026-01-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "9ryx5na",
+      "studentId": "s28",
+      "startDate": "2026-02-01",
+      "endDate": "2026-03-01",
+      "totalAmount": 200,
+      "paidAmount": 100,
+      "isActive": true,
+      "logs": [
+        {
+          "id": "dj0j1bh",
+          "date": "2026-02-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "66ejkt3",
+      "studentId": "s29",
+      "startDate": "2025-11-01",
+      "endDate": "2025-12-01",
+      "totalAmount": 200,
+      "paidAmount": 0,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "qiy4yza",
+          "date": "2025-11-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "trwbiyc",
+      "studentId": "s29",
+      "startDate": "2025-12-01",
+      "endDate": "2026-01-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "e7ql8mu",
+          "date": "2025-12-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "1fmwmnk",
+      "studentId": "s29",
+      "startDate": "2026-01-01",
+      "endDate": "2026-02-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "se2ibjg",
+          "date": "2026-01-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "irpsuog",
+      "studentId": "s29",
+      "startDate": "2026-02-01",
+      "endDate": "2026-03-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": true,
+      "logs": [
+        {
+          "id": "t0wfxgq",
+          "date": "2026-02-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "ddxcd5a",
+      "studentId": "s30",
+      "startDate": "2025-11-01",
+      "endDate": "2025-12-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "goz1n9m",
+          "date": "2025-11-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "sn4tezw",
+      "studentId": "s30",
+      "startDate": "2025-12-01",
+      "endDate": "2026-01-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "2l8ozq3",
+          "date": "2025-12-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "fxd6kpq",
+      "studentId": "s30",
+      "startDate": "2026-01-01",
+      "endDate": "2026-02-01",
+      "totalAmount": 200,
+      "paidAmount": 0,
+      "isActive": false,
+      "logs": [
+        {
+          "id": "04k5rpp",
+          "date": "2026-01-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    },
+    {
+      "id": "n8wm6y2",
+      "studentId": "s30",
+      "startDate": "2026-02-01",
+      "endDate": "2026-03-01",
+      "totalAmount": 200,
+      "paidAmount": 200,
+      "isActive": true,
+      "logs": [
+        {
+          "id": "6y5g13e",
+          "date": "2026-02-01T10:00:00.000Z",
+          "action": "create",
+          "details": "إنشاء اشتراك"
+        }
+      ]
+    }
+  ],
+  "payments": [
+    {
+      "id": "wf9epud",
+      "subscriptionId": "2v47d1m",
+      "amount": 200,
+      "date": "2025-12-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "adtla2r",
+      "subscriptionId": "tqg0cp2",
+      "amount": 200,
+      "date": "2026-01-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "rlkxz7s",
+      "subscriptionId": "lwejy2c",
+      "amount": 100,
+      "date": "2026-02-05",
+      "method": "Cash",
+      "notes": ""
+    },
+    {
+      "id": "ldiqnl2",
+      "subscriptionId": "i7cuazd",
+      "amount": 200,
+      "date": "2025-11-05",
+      "method": "Cash",
+      "notes": ""
+    },
+    {
+      "id": "7i505ym",
+      "subscriptionId": "y7tzcx8",
+      "amount": 200,
+      "date": "2025-12-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "ogzn8yt",
+      "subscriptionId": "ox2ru5z",
+      "amount": 200,
+      "date": "2026-01-05",
+      "method": "Cash",
+      "notes": ""
+    },
+    {
+      "id": "u8so9r1",
+      "subscriptionId": "v7d3n54",
+      "amount": 200,
+      "date": "2026-02-05",
+      "method": "Cash",
+      "notes": ""
+    },
+    {
+      "id": "bxvgfei",
+      "subscriptionId": "t9i52xf",
+      "amount": 200,
+      "date": "2025-11-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "7ufaq67",
+      "subscriptionId": "k2jwbb6",
+      "amount": 200,
+      "date": "2025-12-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "kynu8hz",
+      "subscriptionId": "jk9t8az",
+      "amount": 200,
+      "date": "2026-01-05",
+      "method": "Cash",
+      "notes": ""
+    },
+    {
+      "id": "2j1e9mp",
+      "subscriptionId": "2p8ovpj",
+      "amount": 200,
+      "date": "2026-02-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "p50p3x3",
+      "subscriptionId": "kum1jdf",
+      "amount": 200,
+      "date": "2025-11-05",
+      "method": "Cash",
+      "notes": ""
+    },
+    {
+      "id": "9a2mtxc",
+      "subscriptionId": "u4358eo",
+      "amount": 200,
+      "date": "2025-12-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "f8o13yt",
+      "subscriptionId": "87y9aly",
+      "amount": 200,
+      "date": "2026-01-05",
+      "method": "Cash",
+      "notes": ""
+    },
+    {
+      "id": "5h7yxjx",
+      "subscriptionId": "ke8awi1",
+      "amount": 200,
+      "date": "2026-02-05",
+      "method": "Cash",
+      "notes": ""
+    },
+    {
+      "id": "pkncqim",
+      "subscriptionId": "kijqd33",
+      "amount": 200,
+      "date": "2025-11-05",
+      "method": "Cash",
+      "notes": ""
+    },
+    {
+      "id": "1tlivm7",
+      "subscriptionId": "p6qs5na",
+      "amount": 200,
+      "date": "2025-12-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "h7f2en8",
+      "subscriptionId": "sspciuj",
+      "amount": 200,
+      "date": "2026-01-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "j0nhsaq",
+      "subscriptionId": "mfriu4z",
+      "amount": 200,
+      "date": "2026-02-05",
+      "method": "Cash",
+      "notes": ""
+    },
+    {
+      "id": "nz4z5hk",
+      "subscriptionId": "h5kh520",
+      "amount": 200,
+      "date": "2025-11-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "vrale9a",
+      "subscriptionId": "3mxeg76",
+      "amount": 200,
+      "date": "2026-02-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "emtiar4",
+      "subscriptionId": "5sq8fzz",
+      "amount": 200,
+      "date": "2025-11-05",
+      "method": "Cash",
+      "notes": ""
+    },
+    {
+      "id": "00dpsk1",
+      "subscriptionId": "rlzr19n",
+      "amount": 200,
+      "date": "2025-12-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "4wricav",
+      "subscriptionId": "v9oykrg",
+      "amount": 200,
+      "date": "2026-01-05",
+      "method": "Cash",
+      "notes": ""
+    },
+    {
+      "id": "byzixza",
+      "subscriptionId": "uhlq8yz",
+      "amount": 200,
+      "date": "2026-02-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "lzx68hi",
+      "subscriptionId": "vhpzd3f",
+      "amount": 200,
+      "date": "2025-11-05",
+      "method": "Cash",
+      "notes": ""
+    },
+    {
+      "id": "hdf7r7n",
+      "subscriptionId": "bgosopv",
+      "amount": 200,
+      "date": "2025-12-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "qzr86e1",
+      "subscriptionId": "o0ota91",
+      "amount": 200,
+      "date": "2026-01-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "jil4dy9",
+      "subscriptionId": "45pqcc2",
+      "amount": 200,
+      "date": "2026-02-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "l8tv4mi",
+      "subscriptionId": "lt0v5cs",
+      "amount": 200,
+      "date": "2025-11-05",
+      "method": "Cash",
+      "notes": ""
+    },
+    {
+      "id": "tv5yo9f",
+      "subscriptionId": "man806f",
+      "amount": 200,
+      "date": "2025-12-05",
+      "method": "Cash",
+      "notes": ""
+    },
+    {
+      "id": "8wz1u65",
+      "subscriptionId": "o51421i",
+      "amount": 200,
+      "date": "2026-01-05",
+      "method": "Cash",
+      "notes": ""
+    },
+    {
+      "id": "gbjccht",
+      "subscriptionId": "o0s2xuh",
+      "amount": 200,
+      "date": "2026-02-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "d839sro",
+      "subscriptionId": "cjdufcs",
+      "amount": 200,
+      "date": "2025-11-05",
+      "method": "Cash",
+      "notes": ""
+    },
+    {
+      "id": "s942379",
+      "subscriptionId": "5f1x13d",
+      "amount": 200,
+      "date": "2025-12-05",
+      "method": "Cash",
+      "notes": ""
+    },
+    {
+      "id": "crpdh35",
+      "subscriptionId": "x9jugwj",
+      "amount": 200,
+      "date": "2026-01-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "ycprhj1",
+      "subscriptionId": "30kyj1h",
+      "amount": 100,
+      "date": "2026-02-05",
+      "method": "Cash",
+      "notes": ""
+    },
+    {
+      "id": "d4l27jz",
+      "subscriptionId": "ltvbgzv",
+      "amount": 200,
+      "date": "2025-11-05",
+      "method": "Cash",
+      "notes": ""
+    },
+    {
+      "id": "0lxy0ss",
+      "subscriptionId": "dlye4mu",
+      "amount": 200,
+      "date": "2025-12-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "pug9f2h",
+      "subscriptionId": "drpwmn1",
+      "amount": 100,
+      "date": "2026-01-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "japldpy",
+      "subscriptionId": "hmw4la1",
+      "amount": 200,
+      "date": "2026-02-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "f8cg6sb",
+      "subscriptionId": "y5tiiyu",
+      "amount": 200,
+      "date": "2025-11-05",
+      "method": "Cash",
+      "notes": ""
+    },
+    {
+      "id": "jqttfxa",
+      "subscriptionId": "gmsq9ro",
+      "amount": 200,
+      "date": "2025-12-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "dcxv042",
+      "subscriptionId": "p02gxk8",
+      "amount": 200,
+      "date": "2026-01-05",
+      "method": "Cash",
+      "notes": ""
+    },
+    {
+      "id": "iby8huw",
+      "subscriptionId": "g00vg3i",
+      "amount": 200,
+      "date": "2025-11-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "98250a7",
+      "subscriptionId": "40m1eka",
+      "amount": 200,
+      "date": "2026-01-05",
+      "method": "Cash",
+      "notes": ""
+    },
+    {
+      "id": "i01wjir",
+      "subscriptionId": "j7o5oeo",
+      "amount": 200,
+      "date": "2026-02-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "oo3kh1n",
+      "subscriptionId": "zw8kb7x",
+      "amount": 200,
+      "date": "2025-11-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "ezomxt7",
+      "subscriptionId": "3uek0eo",
+      "amount": 200,
+      "date": "2025-12-05",
+      "method": "Cash",
+      "notes": ""
+    },
+    {
+      "id": "heoay6h",
+      "subscriptionId": "jvarbgl",
+      "amount": 200,
+      "date": "2026-02-05",
+      "method": "Cash",
+      "notes": ""
+    },
+    {
+      "id": "6qxynd4",
+      "subscriptionId": "f0acr1r",
+      "amount": 200,
+      "date": "2025-11-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "epqp3xl",
+      "subscriptionId": "ws4qdd6",
+      "amount": 200,
+      "date": "2025-12-05",
+      "method": "Cash",
+      "notes": ""
+    },
+    {
+      "id": "rzlu6pl",
+      "subscriptionId": "l1pylhq",
+      "amount": 200,
+      "date": "2026-01-05",
+      "method": "Cash",
+      "notes": ""
+    },
+    {
+      "id": "akoqwl5",
+      "subscriptionId": "eka08ey",
+      "amount": 100,
+      "date": "2026-02-05",
+      "method": "Cash",
+      "notes": ""
+    },
+    {
+      "id": "lyy8zow",
+      "subscriptionId": "o2il0mh",
+      "amount": 200,
+      "date": "2025-11-05",
+      "method": "Cash",
+      "notes": ""
+    },
+    {
+      "id": "8mlfkpr",
+      "subscriptionId": "cmr9sh1",
+      "amount": 200,
+      "date": "2025-12-05",
+      "method": "Cash",
+      "notes": ""
+    },
+    {
+      "id": "onttfx5",
+      "subscriptionId": "gxhgoya",
+      "amount": 200,
+      "date": "2026-01-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "un7gr0l",
+      "subscriptionId": "lcj9g5w",
+      "amount": 100,
+      "date": "2026-02-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "v40refh",
+      "subscriptionId": "zknbauf",
+      "amount": 200,
+      "date": "2025-11-05",
+      "method": "Cash",
+      "notes": ""
+    },
+    {
+      "id": "svfdjpw",
+      "subscriptionId": "i56t5qt",
+      "amount": 200,
+      "date": "2025-12-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "hkoygs3",
+      "subscriptionId": "8xqbhn5",
+      "amount": 200,
+      "date": "2026-02-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "j8810ul",
+      "subscriptionId": "wo0klpx",
+      "amount": 200,
+      "date": "2025-12-05",
+      "method": "Cash",
+      "notes": ""
+    },
+    {
+      "id": "t70o0hl",
+      "subscriptionId": "s2ac3qd",
+      "amount": 200,
+      "date": "2026-01-05",
+      "method": "Cash",
+      "notes": ""
+    },
+    {
+      "id": "37h366m",
+      "subscriptionId": "5waakf5",
+      "amount": 200,
+      "date": "2026-02-05",
+      "method": "Cash",
+      "notes": ""
+    },
+    {
+      "id": "ezw822h",
+      "subscriptionId": "6rysm1z",
+      "amount": 200,
+      "date": "2025-11-05",
+      "method": "Cash",
+      "notes": ""
+    },
+    {
+      "id": "rrt7m17",
+      "subscriptionId": "92azxp6",
+      "amount": 200,
+      "date": "2025-12-05",
+      "method": "Cash",
+      "notes": ""
+    },
+    {
+      "id": "t1qc598",
+      "subscriptionId": "72wn2pa",
+      "amount": 200,
+      "date": "2026-01-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "9rb25sp",
+      "subscriptionId": "f1b28ad",
+      "amount": 200,
+      "date": "2026-02-05",
+      "method": "Cash",
+      "notes": ""
+    },
+    {
+      "id": "q9oig59",
+      "subscriptionId": "lbbsn0x",
+      "amount": 200,
+      "date": "2025-11-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "3fte5u0",
+      "subscriptionId": "spqziu5",
+      "amount": 200,
+      "date": "2025-12-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "w1g0ejo",
+      "subscriptionId": "8xfrut1",
+      "amount": 200,
+      "date": "2026-01-05",
+      "method": "Cash",
+      "notes": ""
+    },
+    {
+      "id": "lc808ln",
+      "subscriptionId": "ug81p80",
+      "amount": 200,
+      "date": "2026-02-05",
+      "method": "Cash",
+      "notes": ""
+    },
+    {
+      "id": "ybjvahw",
+      "subscriptionId": "m3a2nhd",
+      "amount": 200,
+      "date": "2025-11-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "bdt45kc",
+      "subscriptionId": "3ycut8w",
+      "amount": 200,
+      "date": "2025-12-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "o5c5g3i",
+      "subscriptionId": "wtgzic8",
+      "amount": 200,
+      "date": "2026-01-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "4prpzpu",
+      "subscriptionId": "vglckl5",
+      "amount": 200,
+      "date": "2026-02-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "4s1orfy",
+      "subscriptionId": "j8sq726",
+      "amount": 200,
+      "date": "2025-11-05",
+      "method": "Cash",
+      "notes": ""
+    },
+    {
+      "id": "oumkruc",
+      "subscriptionId": "vxmqp3z",
+      "amount": 100,
+      "date": "2025-12-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "la43jw7",
+      "subscriptionId": "k2vzj16",
+      "amount": 100,
+      "date": "2026-01-05",
+      "method": "Cash",
+      "notes": ""
+    },
+    {
+      "id": "kw41uwh",
+      "subscriptionId": "t060lde",
+      "amount": 200,
+      "date": "2026-02-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "wmsgk1c",
+      "subscriptionId": "elzutd2",
+      "amount": 200,
+      "date": "2025-11-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "a7e7vky",
+      "subscriptionId": "oyb735b",
+      "amount": 200,
+      "date": "2025-12-05",
+      "method": "Cash",
+      "notes": ""
+    },
+    {
+      "id": "8clwvf0",
+      "subscriptionId": "nnaono4",
+      "amount": 100,
+      "date": "2026-01-05",
+      "method": "Cash",
+      "notes": ""
+    },
+    {
+      "id": "ih8r3tx",
+      "subscriptionId": "thl1mhk",
+      "amount": 200,
+      "date": "2026-02-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "p0l1csz",
+      "subscriptionId": "ha1kesj",
+      "amount": 200,
+      "date": "2026-01-05",
+      "method": "Cash",
+      "notes": ""
+    },
+    {
+      "id": "v01m5mu",
+      "subscriptionId": "dr4b7fo",
+      "amount": 200,
+      "date": "2025-11-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "c1ogjsp",
+      "subscriptionId": "55q91ge",
+      "amount": 200,
+      "date": "2025-12-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "pyr784m",
+      "subscriptionId": "wyjne70",
+      "amount": 100,
+      "date": "2026-01-05",
+      "method": "Cash",
+      "notes": ""
+    },
+    {
+      "id": "r0ndt5b",
+      "subscriptionId": "s8zhow7",
+      "amount": 200,
+      "date": "2026-02-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "aa6rja2",
+      "subscriptionId": "l9ldtag",
+      "amount": 100,
+      "date": "2025-12-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "e6nldzx",
+      "subscriptionId": "gm99hxj",
+      "amount": 200,
+      "date": "2026-01-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "r5zsmqu",
+      "subscriptionId": "3fq2p9j",
+      "amount": 200,
+      "date": "2026-02-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "b3yfv0c",
+      "subscriptionId": "6wsg960",
+      "amount": 100,
+      "date": "2025-11-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "72yrez1",
+      "subscriptionId": "n189dcf",
+      "amount": 200,
+      "date": "2025-12-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "rqevdsj",
+      "subscriptionId": "l6f8dku",
+      "amount": 200,
+      "date": "2026-01-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "6o047mw",
+      "subscriptionId": "3yktjom",
+      "amount": 200,
+      "date": "2026-02-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "yykmq8k",
+      "subscriptionId": "85j2vg6",
+      "amount": 200,
+      "date": "2025-11-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "b8qgp3t",
+      "subscriptionId": "c1zeo2f",
+      "amount": 100,
+      "date": "2025-12-05",
+      "method": "Cash",
+      "notes": ""
+    },
+    {
+      "id": "snai56b",
+      "subscriptionId": "d08rzt8",
+      "amount": 200,
+      "date": "2026-01-05",
+      "method": "Cash",
+      "notes": ""
+    },
+    {
+      "id": "4v7atra",
+      "subscriptionId": "9ryx5na",
+      "amount": 100,
+      "date": "2026-02-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "7j0pjpx",
+      "subscriptionId": "trwbiyc",
+      "amount": 200,
+      "date": "2025-12-05",
+      "method": "Cash",
+      "notes": ""
+    },
+    {
+      "id": "h1ofegx",
+      "subscriptionId": "1fmwmnk",
+      "amount": 200,
+      "date": "2026-01-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "iykaots",
+      "subscriptionId": "irpsuog",
+      "amount": 200,
+      "date": "2026-02-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "5n8hsn4",
+      "subscriptionId": "ddxcd5a",
+      "amount": 200,
+      "date": "2025-11-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "ut3pakd",
+      "subscriptionId": "sn4tezw",
+      "amount": 200,
+      "date": "2025-12-05",
+      "method": "VodafoneCash",
+      "notes": ""
+    },
+    {
+      "id": "jrmrkl6",
+      "subscriptionId": "n8wm6y2",
+      "amount": 200,
+      "date": "2026-02-05",
+      "method": "Cash",
+      "notes": ""
+    }
+  ],
+  "expenses": [
+    {
+      "id": "ca9i7d3",
+      "title": "إيجار القاعات",
+      "amount": 2500,
+      "date": "2025-11-01",
+      "category": "إيجار قاعة"
+    },
+    {
+      "id": "oopnrnh",
+      "title": "طباعة مذكرات",
+      "amount": 920,
+      "date": "2025-11-05",
+      "category": "طباعة مذكرات"
+    },
+    {
+      "id": "thiihha",
+      "title": "رواتب المساعدين",
+      "amount": 1500,
+      "date": "2025-11-28",
+      "category": "رواتب مساعدين"
+    },
+    {
+      "id": "657dcjl",
+      "title": "إيجار القاعات",
+      "amount": 2500,
+      "date": "2025-12-01",
+      "category": "إيجار قاعة"
+    },
+    {
+      "id": "05zmdpm",
+      "title": "طباعة مذكرات",
+      "amount": 966,
+      "date": "2025-12-05",
+      "category": "طباعة مذكرات"
+    },
+    {
+      "id": "pgmfttj",
+      "title": "رواتب المساعدين",
+      "amount": 1500,
+      "date": "2025-12-28",
+      "category": "رواتب مساعدين"
+    },
+    {
+      "id": "47j0ufk",
+      "title": "إيجار القاعات",
+      "amount": 2500,
+      "date": "2026-01-01",
+      "category": "إيجار قاعة"
+    },
+    {
+      "id": "4qpfmth",
+      "title": "طباعة مذكرات",
+      "amount": 1027,
+      "date": "2026-01-05",
+      "category": "طباعة مذكرات"
+    },
+    {
+      "id": "odn9wj3",
+      "title": "رواتب المساعدين",
+      "amount": 1500,
+      "date": "2026-01-28",
+      "category": "رواتب مساعدين"
+    },
+    {
+      "id": "golgrli",
+      "title": "إيجار القاعات",
+      "amount": 2500,
+      "date": "2026-02-01",
+      "category": "إيجار قاعة"
+    },
+    {
+      "id": "cnkt16i",
+      "title": "طباعة مذكرات",
+      "amount": 827,
+      "date": "2026-02-05",
+      "category": "طباعة مذكرات"
+    },
+    {
+      "id": "wrgndns",
+      "title": "رواتب المساعدين",
+      "amount": 1500,
+      "date": "2026-02-28",
+      "category": "رواتب مساعدين"
+    }
+  ],
+  "attendance": [
+    {
+      "id": "y3pbvew",
+      "studentId": "s1",
+      "date": "2025-11-04",
+      "status": "present"
+    },
+    {
+      "id": "qxecuhh",
+      "studentId": "s5",
+      "date": "2025-11-04",
+      "status": "present"
+    },
+    {
+      "id": "wp1r1a9",
+      "studentId": "s9",
+      "date": "2025-11-04",
+      "status": "absent"
+    },
+    {
+      "id": "ki35zs4",
+      "studentId": "s13",
+      "date": "2025-11-04",
+      "status": "absent"
+    },
+    {
+      "id": "1bervr3",
+      "studentId": "s17",
+      "date": "2025-11-04",
+      "status": "present"
+    },
+    {
+      "id": "vko8r65",
+      "studentId": "s21",
+      "date": "2025-11-04",
+      "status": "excused"
+    },
+    {
+      "id": "2eukuob",
+      "studentId": "s25",
+      "date": "2025-11-04",
+      "status": "present"
+    },
+    {
+      "id": "sqcttkj",
+      "studentId": "s29",
+      "date": "2025-11-04",
+      "status": "present"
+    },
+    {
+      "id": "a5sakgr",
+      "studentId": "s1",
+      "date": "2025-11-11",
+      "status": "absent"
+    },
+    {
+      "id": "d3zgr55",
+      "studentId": "s5",
+      "date": "2025-11-11",
+      "status": "present"
+    },
+    {
+      "id": "5glq65b",
+      "studentId": "s9",
+      "date": "2025-11-11",
+      "status": "present"
+    },
+    {
+      "id": "fjc72tx",
+      "studentId": "s13",
+      "date": "2025-11-11",
+      "status": "present"
+    },
+    {
+      "id": "nnylmxe",
+      "studentId": "s17",
+      "date": "2025-11-11",
+      "status": "present"
+    },
+    {
+      "id": "9hwuurf",
+      "studentId": "s21",
+      "date": "2025-11-11",
+      "status": "present"
+    },
+    {
+      "id": "8u7mns0",
+      "studentId": "s25",
+      "date": "2025-11-11",
+      "status": "absent"
+    },
+    {
+      "id": "k2np9k3",
+      "studentId": "s29",
+      "date": "2025-11-11",
+      "status": "present"
+    },
+    {
+      "id": "wpr3xth",
+      "studentId": "s1",
+      "date": "2025-11-18",
+      "status": "present"
+    },
+    {
+      "id": "fytfmf9",
+      "studentId": "s5",
+      "date": "2025-11-18",
+      "status": "present"
+    },
+    {
+      "id": "l01173w",
+      "studentId": "s9",
+      "date": "2025-11-18",
+      "status": "present"
+    },
+    {
+      "id": "0wbbjwv",
+      "studentId": "s13",
+      "date": "2025-11-18",
+      "status": "present"
+    },
+    {
+      "id": "bnvngmz",
+      "studentId": "s17",
+      "date": "2025-11-18",
+      "status": "excused"
+    },
+    {
+      "id": "sh7pis4",
+      "studentId": "s21",
+      "date": "2025-11-18",
+      "status": "present"
+    },
+    {
+      "id": "eb4yu8m",
+      "studentId": "s25",
+      "date": "2025-11-18",
+      "status": "present"
+    },
+    {
+      "id": "uu6i2zw",
+      "studentId": "s29",
+      "date": "2025-11-18",
+      "status": "present"
+    },
+    {
+      "id": "1ngvgo4",
+      "studentId": "s1",
+      "date": "2025-11-25",
+      "status": "present"
+    },
+    {
+      "id": "n6q5p29",
+      "studentId": "s5",
+      "date": "2025-11-25",
+      "status": "present"
+    },
+    {
+      "id": "7tkfbz0",
+      "studentId": "s9",
+      "date": "2025-11-25",
+      "status": "absent"
+    },
+    {
+      "id": "04nbj3n",
+      "studentId": "s13",
+      "date": "2025-11-25",
+      "status": "present"
+    },
+    {
+      "id": "1mgne9p",
+      "studentId": "s17",
+      "date": "2025-11-25",
+      "status": "present"
+    },
+    {
+      "id": "yo4205a",
+      "studentId": "s21",
+      "date": "2025-11-25",
+      "status": "absent"
+    },
+    {
+      "id": "ppevtoi",
+      "studentId": "s25",
+      "date": "2025-11-25",
+      "status": "absent"
+    },
+    {
+      "id": "o161oav",
+      "studentId": "s29",
+      "date": "2025-11-25",
+      "status": "present"
+    },
+    {
+      "id": "085kbo8",
+      "studentId": "s1",
+      "date": "2025-12-04",
+      "status": "absent"
+    },
+    {
+      "id": "s17m2mx",
+      "studentId": "s5",
+      "date": "2025-12-04",
+      "status": "present"
+    },
+    {
+      "id": "jp16out",
+      "studentId": "s9",
+      "date": "2025-12-04",
+      "status": "present"
+    },
+    {
+      "id": "mw4fs45",
+      "studentId": "s13",
+      "date": "2025-12-04",
+      "status": "present"
+    },
+    {
+      "id": "951ighr",
+      "studentId": "s17",
+      "date": "2025-12-04",
+      "status": "present"
+    },
+    {
+      "id": "62jrv89",
+      "studentId": "s21",
+      "date": "2025-12-04",
+      "status": "present"
+    },
+    {
+      "id": "sog5gmq",
+      "studentId": "s25",
+      "date": "2025-12-04",
+      "status": "present"
+    },
+    {
+      "id": "rm9l9ib",
+      "studentId": "s29",
+      "date": "2025-12-04",
+      "status": "present"
+    },
+    {
+      "id": "z4mtjyz",
+      "studentId": "s1",
+      "date": "2025-12-11",
+      "status": "present"
+    },
+    {
+      "id": "jceklod",
+      "studentId": "s5",
+      "date": "2025-12-11",
+      "status": "present"
+    },
+    {
+      "id": "0xptdib",
+      "studentId": "s9",
+      "date": "2025-12-11",
+      "status": "absent"
+    },
+    {
+      "id": "lq8jzlm",
+      "studentId": "s13",
+      "date": "2025-12-11",
+      "status": "present"
+    },
+    {
+      "id": "jjy00mp",
+      "studentId": "s17",
+      "date": "2025-12-11",
+      "status": "present"
+    },
+    {
+      "id": "te807hk",
+      "studentId": "s21",
+      "date": "2025-12-11",
+      "status": "present"
+    },
+    {
+      "id": "4m0bijv",
+      "studentId": "s25",
+      "date": "2025-12-11",
+      "status": "present"
+    },
+    {
+      "id": "9jtpks0",
+      "studentId": "s29",
+      "date": "2025-12-11",
+      "status": "present"
+    },
+    {
+      "id": "bd70b43",
+      "studentId": "s1",
+      "date": "2025-12-18",
+      "status": "present"
+    },
+    {
+      "id": "mw54pzf",
+      "studentId": "s5",
+      "date": "2025-12-18",
+      "status": "excused"
+    },
+    {
+      "id": "o4c1hev",
+      "studentId": "s9",
+      "date": "2025-12-18",
+      "status": "present"
+    },
+    {
+      "id": "ue4fcqx",
+      "studentId": "s13",
+      "date": "2025-12-18",
+      "status": "present"
+    },
+    {
+      "id": "k191e3n",
+      "studentId": "s17",
+      "date": "2025-12-18",
+      "status": "excused"
+    },
+    {
+      "id": "zpjuaxq",
+      "studentId": "s21",
+      "date": "2025-12-18",
+      "status": "present"
+    },
+    {
+      "id": "sjkvecq",
+      "studentId": "s25",
+      "date": "2025-12-18",
+      "status": "absent"
+    },
+    {
+      "id": "heql8ri",
+      "studentId": "s29",
+      "date": "2025-12-18",
+      "status": "present"
+    },
+    {
+      "id": "a525o9d",
+      "studentId": "s1",
+      "date": "2025-12-25",
+      "status": "absent"
+    },
+    {
+      "id": "6l7sn7q",
+      "studentId": "s5",
+      "date": "2025-12-25",
+      "status": "present"
+    },
+    {
+      "id": "eogg9ci",
+      "studentId": "s9",
+      "date": "2025-12-25",
+      "status": "present"
+    },
+    {
+      "id": "ymqfjie",
+      "studentId": "s13",
+      "date": "2025-12-25",
+      "status": "present"
+    },
+    {
+      "id": "ggr8f49",
+      "studentId": "s17",
+      "date": "2025-12-25",
+      "status": "present"
+    },
+    {
+      "id": "fnqic2p",
+      "studentId": "s21",
+      "date": "2025-12-25",
+      "status": "present"
+    },
+    {
+      "id": "566wpgm",
+      "studentId": "s25",
+      "date": "2025-12-25",
+      "status": "absent"
+    },
+    {
+      "id": "53dfmly",
+      "studentId": "s29",
+      "date": "2025-12-25",
+      "status": "absent"
+    },
+    {
+      "id": "zqzokux",
+      "studentId": "s1",
+      "date": "2026-01-04",
+      "status": "excused"
+    },
+    {
+      "id": "tus62eb",
+      "studentId": "s5",
+      "date": "2026-01-04",
+      "status": "present"
+    },
+    {
+      "id": "wnn3aqd",
+      "studentId": "s9",
+      "date": "2026-01-04",
+      "status": "present"
+    },
+    {
+      "id": "4zzcs64",
+      "studentId": "s13",
+      "date": "2026-01-04",
+      "status": "present"
+    },
+    {
+      "id": "48exfs1",
+      "studentId": "s17",
+      "date": "2026-01-04",
+      "status": "present"
+    },
+    {
+      "id": "7vb6z7k",
+      "studentId": "s21",
+      "date": "2026-01-04",
+      "status": "present"
+    },
+    {
+      "id": "kxqb8qv",
+      "studentId": "s25",
+      "date": "2026-01-04",
+      "status": "excused"
+    },
+    {
+      "id": "9cijkq5",
+      "studentId": "s29",
+      "date": "2026-01-04",
+      "status": "present"
+    },
+    {
+      "id": "62wctsq",
+      "studentId": "s1",
+      "date": "2026-01-11",
+      "status": "present"
+    },
+    {
+      "id": "yrxxmc5",
+      "studentId": "s5",
+      "date": "2026-01-11",
+      "status": "excused"
+    },
+    {
+      "id": "5ju7en3",
+      "studentId": "s9",
+      "date": "2026-01-11",
+      "status": "present"
+    },
+    {
+      "id": "57dbyby",
+      "studentId": "s13",
+      "date": "2026-01-11",
+      "status": "present"
+    },
+    {
+      "id": "jk1dhmi",
+      "studentId": "s17",
+      "date": "2026-01-11",
+      "status": "present"
+    },
+    {
+      "id": "zomwmud",
+      "studentId": "s21",
+      "date": "2026-01-11",
+      "status": "present"
+    },
+    {
+      "id": "r6a5cco",
+      "studentId": "s25",
+      "date": "2026-01-11",
+      "status": "absent"
+    },
+    {
+      "id": "czdp20h",
+      "studentId": "s29",
+      "date": "2026-01-11",
+      "status": "excused"
+    },
+    {
+      "id": "fw0sa6n",
+      "studentId": "s1",
+      "date": "2026-01-18",
+      "status": "absent"
+    },
+    {
+      "id": "m83eods",
+      "studentId": "s5",
+      "date": "2026-01-18",
+      "status": "present"
+    },
+    {
+      "id": "h56huv4",
+      "studentId": "s9",
+      "date": "2026-01-18",
+      "status": "present"
+    },
+    {
+      "id": "i6quwkm",
+      "studentId": "s13",
+      "date": "2026-01-18",
+      "status": "excused"
+    },
+    {
+      "id": "v50fp1m",
+      "studentId": "s17",
+      "date": "2026-01-18",
+      "status": "present"
+    },
+    {
+      "id": "sev7o57",
+      "studentId": "s21",
+      "date": "2026-01-18",
+      "status": "present"
+    },
+    {
+      "id": "vez47ae",
+      "studentId": "s25",
+      "date": "2026-01-18",
+      "status": "present"
+    },
+    {
+      "id": "xynuks9",
+      "studentId": "s29",
+      "date": "2026-01-18",
+      "status": "excused"
+    },
+    {
+      "id": "ztssjr3",
+      "studentId": "s1",
+      "date": "2026-01-25",
+      "status": "present"
+    },
+    {
+      "id": "bmeok7b",
+      "studentId": "s5",
+      "date": "2026-01-25",
+      "status": "present"
+    },
+    {
+      "id": "dt8wmws",
+      "studentId": "s9",
+      "date": "2026-01-25",
+      "status": "excused"
+    },
+    {
+      "id": "afd6eok",
+      "studentId": "s13",
+      "date": "2026-01-25",
+      "status": "present"
+    },
+    {
+      "id": "s4l1h8m",
+      "studentId": "s17",
+      "date": "2026-01-25",
+      "status": "present"
+    },
+    {
+      "id": "yn83gil",
+      "studentId": "s21",
+      "date": "2026-01-25",
+      "status": "absent"
+    },
+    {
+      "id": "twcet37",
+      "studentId": "s25",
+      "date": "2026-01-25",
+      "status": "present"
+    },
+    {
+      "id": "9fxhede",
+      "studentId": "s29",
+      "date": "2026-01-25",
+      "status": "present"
+    },
+    {
+      "id": "wbjr6gu",
+      "studentId": "s1",
+      "date": "2026-02-04",
+      "status": "present"
+    },
+    {
+      "id": "kvfsbbm",
+      "studentId": "s5",
+      "date": "2026-02-04",
+      "status": "absent"
+    },
+    {
+      "id": "pz6kpq5",
+      "studentId": "s9",
+      "date": "2026-02-04",
+      "status": "present"
+    },
+    {
+      "id": "r3x20px",
+      "studentId": "s13",
+      "date": "2026-02-04",
+      "status": "present"
+    },
+    {
+      "id": "ccoq60u",
+      "studentId": "s17",
+      "date": "2026-02-04",
+      "status": "present"
+    },
+    {
+      "id": "sj36wba",
+      "studentId": "s21",
+      "date": "2026-02-04",
+      "status": "present"
+    },
+    {
+      "id": "ygsqqll",
+      "studentId": "s25",
+      "date": "2026-02-04",
+      "status": "present"
+    },
+    {
+      "id": "hul8q68",
+      "studentId": "s29",
+      "date": "2026-02-04",
+      "status": "present"
+    },
+    {
+      "id": "s0vmusv",
+      "studentId": "s1",
+      "date": "2026-02-11",
+      "status": "present"
+    },
+    {
+      "id": "4rhnt1b",
+      "studentId": "s5",
+      "date": "2026-02-11",
+      "status": "present"
+    },
+    {
+      "id": "7r56o8w",
+      "studentId": "s9",
+      "date": "2026-02-11",
+      "status": "present"
+    },
+    {
+      "id": "x7mjewo",
+      "studentId": "s13",
+      "date": "2026-02-11",
+      "status": "present"
+    },
+    {
+      "id": "d2o52js",
+      "studentId": "s17",
+      "date": "2026-02-11",
+      "status": "excused"
+    },
+    {
+      "id": "tkay5a7",
+      "studentId": "s21",
+      "date": "2026-02-11",
+      "status": "present"
+    },
+    {
+      "id": "z04v9ke",
+      "studentId": "s25",
+      "date": "2026-02-11",
+      "status": "present"
+    },
+    {
+      "id": "eqmh268",
+      "studentId": "s29",
+      "date": "2026-02-11",
+      "status": "present"
+    },
+    {
+      "id": "dyhhdfe",
+      "studentId": "s1",
+      "date": "2026-02-18",
+      "status": "absent"
+    },
+    {
+      "id": "s2xvnd0",
+      "studentId": "s5",
+      "date": "2026-02-18",
+      "status": "present"
+    },
+    {
+      "id": "ms9ne31",
+      "studentId": "s9",
+      "date": "2026-02-18",
+      "status": "present"
+    },
+    {
+      "id": "m3tirjg",
+      "studentId": "s13",
+      "date": "2026-02-18",
+      "status": "present"
+    },
+    {
+      "id": "iaz3bac",
+      "studentId": "s17",
+      "date": "2026-02-18",
+      "status": "present"
+    },
+    {
+      "id": "18vw1oo",
+      "studentId": "s21",
+      "date": "2026-02-18",
+      "status": "present"
+    },
+    {
+      "id": "zja88s3",
+      "studentId": "s25",
+      "date": "2026-02-18",
+      "status": "present"
+    },
+    {
+      "id": "krnss04",
+      "studentId": "s29",
+      "date": "2026-02-18",
+      "status": "absent"
+    },
+    {
+      "id": "zssq3g3",
+      "studentId": "s1",
+      "date": "2026-02-25",
+      "status": "present"
+    },
+    {
+      "id": "abthxgz",
+      "studentId": "s5",
+      "date": "2026-02-25",
+      "status": "present"
+    },
+    {
+      "id": "gc0sk8m",
+      "studentId": "s9",
+      "date": "2026-02-25",
+      "status": "present"
+    },
+    {
+      "id": "c98raec",
+      "studentId": "s13",
+      "date": "2026-02-25",
+      "status": "present"
+    },
+    {
+      "id": "sg5hxzu",
+      "studentId": "s17",
+      "date": "2026-02-25",
+      "status": "present"
+    },
+    {
+      "id": "9uawof7",
+      "studentId": "s21",
+      "date": "2026-02-25",
+      "status": "present"
+    },
+    {
+      "id": "gaucnd1",
+      "studentId": "s25",
+      "date": "2026-02-25",
+      "status": "present"
+    },
+    {
+      "id": "4npmgk2",
+      "studentId": "s29",
+      "date": "2026-02-25",
+      "status": "absent"
+    },
+    {
+      "id": "q87sk4x",
+      "studentId": "s2",
+      "date": "2025-11-04",
+      "status": "present"
+    },
+    {
+      "id": "l5pr2al",
+      "studentId": "s6",
+      "date": "2025-11-04",
+      "status": "present"
+    },
+    {
+      "id": "ntvgsxi",
+      "studentId": "s10",
+      "date": "2025-11-04",
+      "status": "present"
+    },
+    {
+      "id": "v7xugpr",
+      "studentId": "s14",
+      "date": "2025-11-04",
+      "status": "present"
+    },
+    {
+      "id": "jv6vmv6",
+      "studentId": "s18",
+      "date": "2025-11-04",
+      "status": "present"
+    },
+    {
+      "id": "jj1lrow",
+      "studentId": "s22",
+      "date": "2025-11-04",
+      "status": "present"
+    },
+    {
+      "id": "lzt6fo8",
+      "studentId": "s26",
+      "date": "2025-11-04",
+      "status": "present"
+    },
+    {
+      "id": "7x8zezt",
+      "studentId": "s30",
+      "date": "2025-11-04",
+      "status": "absent"
+    },
+    {
+      "id": "iooxg19",
+      "studentId": "s2",
+      "date": "2025-11-11",
+      "status": "absent"
+    },
+    {
+      "id": "4g7l3i2",
+      "studentId": "s6",
+      "date": "2025-11-11",
+      "status": "present"
+    },
+    {
+      "id": "4x3bm7q",
+      "studentId": "s10",
+      "date": "2025-11-11",
+      "status": "absent"
+    },
+    {
+      "id": "41i0n69",
+      "studentId": "s14",
+      "date": "2025-11-11",
+      "status": "absent"
+    },
+    {
+      "id": "xtneo28",
+      "studentId": "s18",
+      "date": "2025-11-11",
+      "status": "present"
+    },
+    {
+      "id": "m4jem7a",
+      "studentId": "s22",
+      "date": "2025-11-11",
+      "status": "present"
+    },
+    {
+      "id": "neftlsu",
+      "studentId": "s26",
+      "date": "2025-11-11",
+      "status": "excused"
+    },
+    {
+      "id": "p3czfgk",
+      "studentId": "s30",
+      "date": "2025-11-11",
+      "status": "absent"
+    },
+    {
+      "id": "4y9zub4",
+      "studentId": "s2",
+      "date": "2025-11-18",
+      "status": "present"
+    },
+    {
+      "id": "rh0kxex",
+      "studentId": "s6",
+      "date": "2025-11-18",
+      "status": "present"
+    },
+    {
+      "id": "246eo0g",
+      "studentId": "s10",
+      "date": "2025-11-18",
+      "status": "present"
+    },
+    {
+      "id": "nhv7eem",
+      "studentId": "s14",
+      "date": "2025-11-18",
+      "status": "present"
+    },
+    {
+      "id": "2mptkd7",
+      "studentId": "s18",
+      "date": "2025-11-18",
+      "status": "present"
+    },
+    {
+      "id": "8xz86yz",
+      "studentId": "s22",
+      "date": "2025-11-18",
+      "status": "present"
+    },
+    {
+      "id": "1w8aa6n",
+      "studentId": "s26",
+      "date": "2025-11-18",
+      "status": "present"
+    },
+    {
+      "id": "qcyepei",
+      "studentId": "s30",
+      "date": "2025-11-18",
+      "status": "present"
+    },
+    {
+      "id": "7u0cuj4",
+      "studentId": "s2",
+      "date": "2025-11-25",
+      "status": "absent"
+    },
+    {
+      "id": "twl2k8a",
+      "studentId": "s6",
+      "date": "2025-11-25",
+      "status": "present"
+    },
+    {
+      "id": "rk8a33e",
+      "studentId": "s10",
+      "date": "2025-11-25",
+      "status": "present"
+    },
+    {
+      "id": "8bcrn75",
+      "studentId": "s14",
+      "date": "2025-11-25",
+      "status": "present"
+    },
+    {
+      "id": "8rfr0lg",
+      "studentId": "s18",
+      "date": "2025-11-25",
+      "status": "present"
+    },
+    {
+      "id": "gok6g6p",
+      "studentId": "s22",
+      "date": "2025-11-25",
+      "status": "present"
+    },
+    {
+      "id": "llg9hit",
+      "studentId": "s26",
+      "date": "2025-11-25",
+      "status": "present"
+    },
+    {
+      "id": "v0xk75y",
+      "studentId": "s30",
+      "date": "2025-11-25",
+      "status": "absent"
+    },
+    {
+      "id": "cq7nams",
+      "studentId": "s2",
+      "date": "2025-12-04",
+      "status": "absent"
+    },
+    {
+      "id": "e1lru2m",
+      "studentId": "s6",
+      "date": "2025-12-04",
+      "status": "absent"
+    },
+    {
+      "id": "bq9xl30",
+      "studentId": "s10",
+      "date": "2025-12-04",
+      "status": "present"
+    },
+    {
+      "id": "hsug0rf",
+      "studentId": "s14",
+      "date": "2025-12-04",
+      "status": "present"
+    },
+    {
+      "id": "sehis3j",
+      "studentId": "s18",
+      "date": "2025-12-04",
+      "status": "present"
+    },
+    {
+      "id": "624iqez",
+      "studentId": "s22",
+      "date": "2025-12-04",
+      "status": "present"
+    },
+    {
+      "id": "03ebhr9",
+      "studentId": "s26",
+      "date": "2025-12-04",
+      "status": "present"
+    },
+    {
+      "id": "xzzv5l3",
+      "studentId": "s30",
+      "date": "2025-12-04",
+      "status": "absent"
+    },
+    {
+      "id": "nn4l837",
+      "studentId": "s2",
+      "date": "2025-12-11",
+      "status": "present"
+    },
+    {
+      "id": "vxcm0rv",
+      "studentId": "s6",
+      "date": "2025-12-11",
+      "status": "present"
+    },
+    {
+      "id": "z2pjbii",
+      "studentId": "s10",
+      "date": "2025-12-11",
+      "status": "absent"
+    },
+    {
+      "id": "7oe3wq6",
+      "studentId": "s14",
+      "date": "2025-12-11",
+      "status": "present"
+    },
+    {
+      "id": "y1f3xy5",
+      "studentId": "s18",
+      "date": "2025-12-11",
+      "status": "present"
+    },
+    {
+      "id": "h58rds2",
+      "studentId": "s22",
+      "date": "2025-12-11",
+      "status": "present"
+    },
+    {
+      "id": "1b9iy0s",
+      "studentId": "s26",
+      "date": "2025-12-11",
+      "status": "present"
+    },
+    {
+      "id": "kku1cks",
+      "studentId": "s30",
+      "date": "2025-12-11",
+      "status": "absent"
+    },
+    {
+      "id": "xw2iro1",
+      "studentId": "s2",
+      "date": "2025-12-18",
+      "status": "present"
+    },
+    {
+      "id": "hpjv30u",
+      "studentId": "s6",
+      "date": "2025-12-18",
+      "status": "present"
+    },
+    {
+      "id": "5392xrp",
+      "studentId": "s10",
+      "date": "2025-12-18",
+      "status": "present"
+    },
+    {
+      "id": "6pntsk2",
+      "studentId": "s14",
+      "date": "2025-12-18",
+      "status": "present"
+    },
+    {
+      "id": "3x303h4",
+      "studentId": "s18",
+      "date": "2025-12-18",
+      "status": "present"
+    },
+    {
+      "id": "4rcs3im",
+      "studentId": "s22",
+      "date": "2025-12-18",
+      "status": "present"
+    },
+    {
+      "id": "xrdmfk4",
+      "studentId": "s26",
+      "date": "2025-12-18",
+      "status": "present"
+    },
+    {
+      "id": "ry0wz3g",
+      "studentId": "s30",
+      "date": "2025-12-18",
+      "status": "present"
+    },
+    {
+      "id": "h00k7i3",
+      "studentId": "s2",
+      "date": "2025-12-25",
+      "status": "present"
+    },
+    {
+      "id": "lbyyxgg",
+      "studentId": "s6",
+      "date": "2025-12-25",
+      "status": "present"
+    },
+    {
+      "id": "l0abxbq",
+      "studentId": "s10",
+      "date": "2025-12-25",
+      "status": "present"
+    },
+    {
+      "id": "25eeweg",
+      "studentId": "s14",
+      "date": "2025-12-25",
+      "status": "present"
+    },
+    {
+      "id": "qgk03gp",
+      "studentId": "s18",
+      "date": "2025-12-25",
+      "status": "present"
+    },
+    {
+      "id": "2icp9wp",
+      "studentId": "s22",
+      "date": "2025-12-25",
+      "status": "present"
+    },
+    {
+      "id": "9pvy5od",
+      "studentId": "s26",
+      "date": "2025-12-25",
+      "status": "excused"
+    },
+    {
+      "id": "pfc8z4h",
+      "studentId": "s30",
+      "date": "2025-12-25",
+      "status": "present"
+    },
+    {
+      "id": "qlmus9z",
+      "studentId": "s2",
+      "date": "2026-01-04",
+      "status": "absent"
+    },
+    {
+      "id": "aiw1s8w",
+      "studentId": "s6",
+      "date": "2026-01-04",
+      "status": "present"
+    },
+    {
+      "id": "w3dozqq",
+      "studentId": "s10",
+      "date": "2026-01-04",
+      "status": "present"
+    },
+    {
+      "id": "aj2xdxv",
+      "studentId": "s14",
+      "date": "2026-01-04",
+      "status": "absent"
+    },
+    {
+      "id": "es1mn8l",
+      "studentId": "s18",
+      "date": "2026-01-04",
+      "status": "present"
+    },
+    {
+      "id": "e76bx2d",
+      "studentId": "s22",
+      "date": "2026-01-04",
+      "status": "present"
+    },
+    {
+      "id": "im2jskf",
+      "studentId": "s26",
+      "date": "2026-01-04",
+      "status": "present"
+    },
+    {
+      "id": "3xx82na",
+      "studentId": "s30",
+      "date": "2026-01-04",
+      "status": "present"
+    },
+    {
+      "id": "swfmax3",
+      "studentId": "s2",
+      "date": "2026-01-11",
+      "status": "present"
+    },
+    {
+      "id": "wl37vdo",
+      "studentId": "s6",
+      "date": "2026-01-11",
+      "status": "present"
+    },
+    {
+      "id": "1b148w0",
+      "studentId": "s10",
+      "date": "2026-01-11",
+      "status": "present"
+    },
+    {
+      "id": "qnkw908",
+      "studentId": "s14",
+      "date": "2026-01-11",
+      "status": "present"
+    },
+    {
+      "id": "lbe3tjl",
+      "studentId": "s18",
+      "date": "2026-01-11",
+      "status": "present"
+    },
+    {
+      "id": "sqztdu6",
+      "studentId": "s22",
+      "date": "2026-01-11",
+      "status": "excused"
+    },
+    {
+      "id": "j8xbtap",
+      "studentId": "s26",
+      "date": "2026-01-11",
+      "status": "absent"
+    },
+    {
+      "id": "6d1w2ke",
+      "studentId": "s30",
+      "date": "2026-01-11",
+      "status": "absent"
+    },
+    {
+      "id": "hbx5hsb",
+      "studentId": "s2",
+      "date": "2026-01-18",
+      "status": "excused"
+    },
+    {
+      "id": "n4dfea6",
+      "studentId": "s6",
+      "date": "2026-01-18",
+      "status": "present"
+    },
+    {
+      "id": "dkhuxds",
+      "studentId": "s10",
+      "date": "2026-01-18",
+      "status": "present"
+    },
+    {
+      "id": "y3nwk5k",
+      "studentId": "s14",
+      "date": "2026-01-18",
+      "status": "present"
+    },
+    {
+      "id": "3kbvcar",
+      "studentId": "s18",
+      "date": "2026-01-18",
+      "status": "present"
+    },
+    {
+      "id": "jlmj8ea",
+      "studentId": "s22",
+      "date": "2026-01-18",
+      "status": "present"
+    },
+    {
+      "id": "nzilxe1",
+      "studentId": "s26",
+      "date": "2026-01-18",
+      "status": "present"
+    },
+    {
+      "id": "go4kpeq",
+      "studentId": "s30",
+      "date": "2026-01-18",
+      "status": "present"
+    },
+    {
+      "id": "kbfoex9",
+      "studentId": "s2",
+      "date": "2026-01-25",
+      "status": "present"
+    },
+    {
+      "id": "d0v1cci",
+      "studentId": "s6",
+      "date": "2026-01-25",
+      "status": "present"
+    },
+    {
+      "id": "cntdk0f",
+      "studentId": "s10",
+      "date": "2026-01-25",
+      "status": "present"
+    },
+    {
+      "id": "wp4skxc",
+      "studentId": "s14",
+      "date": "2026-01-25",
+      "status": "present"
+    },
+    {
+      "id": "1bs4cc9",
+      "studentId": "s18",
+      "date": "2026-01-25",
+      "status": "present"
+    },
+    {
+      "id": "2shp0jx",
+      "studentId": "s22",
+      "date": "2026-01-25",
+      "status": "present"
+    },
+    {
+      "id": "dwg4icy",
+      "studentId": "s26",
+      "date": "2026-01-25",
+      "status": "present"
+    },
+    {
+      "id": "fl8ge0t",
+      "studentId": "s30",
+      "date": "2026-01-25",
+      "status": "present"
+    },
+    {
+      "id": "jovoxch",
+      "studentId": "s2",
+      "date": "2026-02-04",
+      "status": "absent"
+    },
+    {
+      "id": "sa8yz7z",
+      "studentId": "s6",
+      "date": "2026-02-04",
+      "status": "present"
+    },
+    {
+      "id": "fvcynpi",
+      "studentId": "s10",
+      "date": "2026-02-04",
+      "status": "excused"
+    },
+    {
+      "id": "bh2e1iq",
+      "studentId": "s14",
+      "date": "2026-02-04",
+      "status": "present"
+    },
+    {
+      "id": "m8uzc77",
+      "studentId": "s18",
+      "date": "2026-02-04",
+      "status": "present"
+    },
+    {
+      "id": "m8rbuaj",
+      "studentId": "s22",
+      "date": "2026-02-04",
+      "status": "present"
+    },
+    {
+      "id": "k6l2mvg",
+      "studentId": "s26",
+      "date": "2026-02-04",
+      "status": "excused"
+    },
+    {
+      "id": "0mu50zs",
+      "studentId": "s30",
+      "date": "2026-02-04",
+      "status": "present"
+    },
+    {
+      "id": "yg8bbdl",
+      "studentId": "s2",
+      "date": "2026-02-11",
+      "status": "present"
+    },
+    {
+      "id": "o9uu6uc",
+      "studentId": "s6",
+      "date": "2026-02-11",
+      "status": "present"
+    },
+    {
+      "id": "fwuo6b0",
+      "studentId": "s10",
+      "date": "2026-02-11",
+      "status": "excused"
+    },
+    {
+      "id": "ksgmnps",
+      "studentId": "s14",
+      "date": "2026-02-11",
+      "status": "absent"
+    },
+    {
+      "id": "1vm2xlr",
+      "studentId": "s18",
+      "date": "2026-02-11",
+      "status": "present"
+    },
+    {
+      "id": "8xofzrl",
+      "studentId": "s22",
+      "date": "2026-02-11",
+      "status": "absent"
+    },
+    {
+      "id": "mk9xznp",
+      "studentId": "s26",
+      "date": "2026-02-11",
+      "status": "excused"
+    },
+    {
+      "id": "p2eerss",
+      "studentId": "s30",
+      "date": "2026-02-11",
+      "status": "present"
+    },
+    {
+      "id": "grkccka",
+      "studentId": "s2",
+      "date": "2026-02-18",
+      "status": "present"
+    },
+    {
+      "id": "3j8c64c",
+      "studentId": "s6",
+      "date": "2026-02-18",
+      "status": "present"
+    },
+    {
+      "id": "8s5uqqg",
+      "studentId": "s10",
+      "date": "2026-02-18",
+      "status": "excused"
+    },
+    {
+      "id": "xv6ion5",
+      "studentId": "s14",
+      "date": "2026-02-18",
+      "status": "present"
+    },
+    {
+      "id": "evtmv68",
+      "studentId": "s18",
+      "date": "2026-02-18",
+      "status": "present"
+    },
+    {
+      "id": "hw2xda9",
+      "studentId": "s22",
+      "date": "2026-02-18",
+      "status": "present"
+    },
+    {
+      "id": "x55zbsh",
+      "studentId": "s26",
+      "date": "2026-02-18",
+      "status": "present"
+    },
+    {
+      "id": "zoni4mi",
+      "studentId": "s30",
+      "date": "2026-02-18",
+      "status": "present"
+    },
+    {
+      "id": "okv47iy",
+      "studentId": "s2",
+      "date": "2026-02-25",
+      "status": "present"
+    },
+    {
+      "id": "0wxdc7k",
+      "studentId": "s6",
+      "date": "2026-02-25",
+      "status": "present"
+    },
+    {
+      "id": "9qjs9hl",
+      "studentId": "s10",
+      "date": "2026-02-25",
+      "status": "present"
+    },
+    {
+      "id": "68gtd1r",
+      "studentId": "s14",
+      "date": "2026-02-25",
+      "status": "present"
+    },
+    {
+      "id": "77cd97a",
+      "studentId": "s18",
+      "date": "2026-02-25",
+      "status": "excused"
+    },
+    {
+      "id": "vge7asf",
+      "studentId": "s22",
+      "date": "2026-02-25",
+      "status": "excused"
+    },
+    {
+      "id": "u1vqw8j",
+      "studentId": "s26",
+      "date": "2026-02-25",
+      "status": "present"
+    },
+    {
+      "id": "ppl8tt4",
+      "studentId": "s30",
+      "date": "2026-02-25",
+      "status": "present"
+    },
+    {
+      "id": "hribi4z",
+      "studentId": "s3",
+      "date": "2025-11-04",
+      "status": "present"
+    },
+    {
+      "id": "02h9z7a",
+      "studentId": "s7",
+      "date": "2025-11-04",
+      "status": "present"
+    },
+    {
+      "id": "ce0dojj",
+      "studentId": "s11",
+      "date": "2025-11-04",
+      "status": "absent"
+    },
+    {
+      "id": "0p52rf0",
+      "studentId": "s15",
+      "date": "2025-11-04",
+      "status": "present"
+    },
+    {
+      "id": "qnllidq",
+      "studentId": "s19",
+      "date": "2025-11-04",
+      "status": "present"
+    },
+    {
+      "id": "y8xqbgf",
+      "studentId": "s23",
+      "date": "2025-11-04",
+      "status": "present"
+    },
+    {
+      "id": "xs768kq",
+      "studentId": "s27",
+      "date": "2025-11-04",
+      "status": "present"
+    },
+    {
+      "id": "9kjr6mc",
+      "studentId": "s3",
+      "date": "2025-11-11",
+      "status": "present"
+    },
+    {
+      "id": "e8s2dsy",
+      "studentId": "s7",
+      "date": "2025-11-11",
+      "status": "present"
+    },
+    {
+      "id": "bpzskmu",
+      "studentId": "s11",
+      "date": "2025-11-11",
+      "status": "present"
+    },
+    {
+      "id": "1iigh6e",
+      "studentId": "s15",
+      "date": "2025-11-11",
+      "status": "present"
+    },
+    {
+      "id": "7jl28wt",
+      "studentId": "s19",
+      "date": "2025-11-11",
+      "status": "present"
+    },
+    {
+      "id": "o5w5wmr",
+      "studentId": "s23",
+      "date": "2025-11-11",
+      "status": "present"
+    },
+    {
+      "id": "is6d5pf",
+      "studentId": "s27",
+      "date": "2025-11-11",
+      "status": "absent"
+    },
+    {
+      "id": "uv3srtm",
+      "studentId": "s3",
+      "date": "2025-11-18",
+      "status": "present"
+    },
+    {
+      "id": "o57vhha",
+      "studentId": "s7",
+      "date": "2025-11-18",
+      "status": "absent"
+    },
+    {
+      "id": "vo9oohh",
+      "studentId": "s11",
+      "date": "2025-11-18",
+      "status": "absent"
+    },
+    {
+      "id": "ltww6le",
+      "studentId": "s15",
+      "date": "2025-11-18",
+      "status": "present"
+    },
+    {
+      "id": "f8hsqg2",
+      "studentId": "s19",
+      "date": "2025-11-18",
+      "status": "present"
+    },
+    {
+      "id": "1ak7axm",
+      "studentId": "s23",
+      "date": "2025-11-18",
+      "status": "present"
+    },
+    {
+      "id": "lmu0iz3",
+      "studentId": "s27",
+      "date": "2025-11-18",
+      "status": "absent"
+    },
+    {
+      "id": "u691qqi",
+      "studentId": "s3",
+      "date": "2025-11-25",
+      "status": "present"
+    },
+    {
+      "id": "vbupj0a",
+      "studentId": "s7",
+      "date": "2025-11-25",
+      "status": "present"
+    },
+    {
+      "id": "k2z56qd",
+      "studentId": "s11",
+      "date": "2025-11-25",
+      "status": "present"
+    },
+    {
+      "id": "s41vhnq",
+      "studentId": "s15",
+      "date": "2025-11-25",
+      "status": "absent"
+    },
+    {
+      "id": "makqfrf",
+      "studentId": "s19",
+      "date": "2025-11-25",
+      "status": "present"
+    },
+    {
+      "id": "jrlor1m",
+      "studentId": "s23",
+      "date": "2025-11-25",
+      "status": "absent"
+    },
+    {
+      "id": "hpsyr9a",
+      "studentId": "s27",
+      "date": "2025-11-25",
+      "status": "present"
+    },
+    {
+      "id": "o14rah2",
+      "studentId": "s3",
+      "date": "2025-12-04",
+      "status": "absent"
+    },
+    {
+      "id": "zka6jv9",
+      "studentId": "s7",
+      "date": "2025-12-04",
+      "status": "absent"
+    },
+    {
+      "id": "fnahoa1",
+      "studentId": "s11",
+      "date": "2025-12-04",
+      "status": "absent"
+    },
+    {
+      "id": "bgzty3r",
+      "studentId": "s15",
+      "date": "2025-12-04",
+      "status": "present"
+    },
+    {
+      "id": "e6k9ns7",
+      "studentId": "s19",
+      "date": "2025-12-04",
+      "status": "absent"
+    },
+    {
+      "id": "2dmnbeg",
+      "studentId": "s23",
+      "date": "2025-12-04",
+      "status": "present"
+    },
+    {
+      "id": "bmphnni",
+      "studentId": "s27",
+      "date": "2025-12-04",
+      "status": "present"
+    },
+    {
+      "id": "7kkewt2",
+      "studentId": "s3",
+      "date": "2025-12-11",
+      "status": "present"
+    },
+    {
+      "id": "pa06t4q",
+      "studentId": "s7",
+      "date": "2025-12-11",
+      "status": "excused"
+    },
+    {
+      "id": "p6zc15u",
+      "studentId": "s11",
+      "date": "2025-12-11",
+      "status": "present"
+    },
+    {
+      "id": "u78r5h6",
+      "studentId": "s15",
+      "date": "2025-12-11",
+      "status": "present"
+    },
+    {
+      "id": "10gzk0p",
+      "studentId": "s19",
+      "date": "2025-12-11",
+      "status": "absent"
+    },
+    {
+      "id": "uu8xmfg",
+      "studentId": "s23",
+      "date": "2025-12-11",
+      "status": "present"
+    },
+    {
+      "id": "76toeay",
+      "studentId": "s27",
+      "date": "2025-12-11",
+      "status": "present"
+    },
+    {
+      "id": "cghoqfq",
+      "studentId": "s3",
+      "date": "2025-12-18",
+      "status": "present"
+    },
+    {
+      "id": "i2nl7gt",
+      "studentId": "s7",
+      "date": "2025-12-18",
+      "status": "present"
+    },
+    {
+      "id": "fqcufiv",
+      "studentId": "s11",
+      "date": "2025-12-18",
+      "status": "present"
+    },
+    {
+      "id": "2xh3esk",
+      "studentId": "s15",
+      "date": "2025-12-18",
+      "status": "present"
+    },
+    {
+      "id": "6g0a5dt",
+      "studentId": "s19",
+      "date": "2025-12-18",
+      "status": "present"
+    },
+    {
+      "id": "4l5xqxs",
+      "studentId": "s23",
+      "date": "2025-12-18",
+      "status": "present"
+    },
+    {
+      "id": "35zgs11",
+      "studentId": "s27",
+      "date": "2025-12-18",
+      "status": "absent"
+    },
+    {
+      "id": "qko9gt4",
+      "studentId": "s3",
+      "date": "2025-12-25",
+      "status": "present"
+    },
+    {
+      "id": "mhl7rbq",
+      "studentId": "s7",
+      "date": "2025-12-25",
+      "status": "absent"
+    },
+    {
+      "id": "5df64yi",
+      "studentId": "s11",
+      "date": "2025-12-25",
+      "status": "present"
+    },
+    {
+      "id": "q89ij8x",
+      "studentId": "s15",
+      "date": "2025-12-25",
+      "status": "absent"
+    },
+    {
+      "id": "rlkkik5",
+      "studentId": "s19",
+      "date": "2025-12-25",
+      "status": "present"
+    },
+    {
+      "id": "ylncl12",
+      "studentId": "s23",
+      "date": "2025-12-25",
+      "status": "excused"
+    },
+    {
+      "id": "jn4o9d0",
+      "studentId": "s27",
+      "date": "2025-12-25",
+      "status": "present"
+    },
+    {
+      "id": "8aez800",
+      "studentId": "s3",
+      "date": "2026-01-04",
+      "status": "present"
+    },
+    {
+      "id": "62976p0",
+      "studentId": "s7",
+      "date": "2026-01-04",
+      "status": "excused"
+    },
+    {
+      "id": "c1137hs",
+      "studentId": "s11",
+      "date": "2026-01-04",
+      "status": "present"
+    },
+    {
+      "id": "utrbwmj",
+      "studentId": "s15",
+      "date": "2026-01-04",
+      "status": "present"
+    },
+    {
+      "id": "lzpz4x9",
+      "studentId": "s19",
+      "date": "2026-01-04",
+      "status": "present"
+    },
+    {
+      "id": "njj8ejy",
+      "studentId": "s23",
+      "date": "2026-01-04",
+      "status": "present"
+    },
+    {
+      "id": "au0wmq7",
+      "studentId": "s27",
+      "date": "2026-01-04",
+      "status": "present"
+    },
+    {
+      "id": "328k8c0",
+      "studentId": "s3",
+      "date": "2026-01-11",
+      "status": "absent"
+    },
+    {
+      "id": "6h9annn",
+      "studentId": "s7",
+      "date": "2026-01-11",
+      "status": "present"
+    },
+    {
+      "id": "gtcq6xt",
+      "studentId": "s11",
+      "date": "2026-01-11",
+      "status": "absent"
+    },
+    {
+      "id": "3qjmdtd",
+      "studentId": "s15",
+      "date": "2026-01-11",
+      "status": "absent"
+    },
+    {
+      "id": "fga13gm",
+      "studentId": "s19",
+      "date": "2026-01-11",
+      "status": "present"
+    },
+    {
+      "id": "g4rgyz2",
+      "studentId": "s23",
+      "date": "2026-01-11",
+      "status": "present"
+    },
+    {
+      "id": "enj55yz",
+      "studentId": "s27",
+      "date": "2026-01-11",
+      "status": "present"
+    },
+    {
+      "id": "bh9uzy9",
+      "studentId": "s3",
+      "date": "2026-01-18",
+      "status": "absent"
+    },
+    {
+      "id": "8hprvgg",
+      "studentId": "s7",
+      "date": "2026-01-18",
+      "status": "present"
+    },
+    {
+      "id": "0x3ryp8",
+      "studentId": "s11",
+      "date": "2026-01-18",
+      "status": "absent"
+    },
+    {
+      "id": "0di01m5",
+      "studentId": "s15",
+      "date": "2026-01-18",
+      "status": "present"
+    },
+    {
+      "id": "7bt426k",
+      "studentId": "s19",
+      "date": "2026-01-18",
+      "status": "present"
+    },
+    {
+      "id": "bv1gkjc",
+      "studentId": "s23",
+      "date": "2026-01-18",
+      "status": "present"
+    },
+    {
+      "id": "7h780iq",
+      "studentId": "s27",
+      "date": "2026-01-18",
+      "status": "absent"
+    },
+    {
+      "id": "jn6v8ev",
+      "studentId": "s3",
+      "date": "2026-01-25",
+      "status": "present"
+    },
+    {
+      "id": "gdlv9vb",
+      "studentId": "s7",
+      "date": "2026-01-25",
+      "status": "absent"
+    },
+    {
+      "id": "r85jxjx",
+      "studentId": "s11",
+      "date": "2026-01-25",
+      "status": "present"
+    },
+    {
+      "id": "a5av5iw",
+      "studentId": "s15",
+      "date": "2026-01-25",
+      "status": "present"
+    },
+    {
+      "id": "jvomkyk",
+      "studentId": "s19",
+      "date": "2026-01-25",
+      "status": "absent"
+    },
+    {
+      "id": "7f4bv0m",
+      "studentId": "s23",
+      "date": "2026-01-25",
+      "status": "present"
+    },
+    {
+      "id": "gefrixu",
+      "studentId": "s27",
+      "date": "2026-01-25",
+      "status": "present"
+    },
+    {
+      "id": "tcidhxb",
+      "studentId": "s3",
+      "date": "2026-02-04",
+      "status": "present"
+    },
+    {
+      "id": "gszqtce",
+      "studentId": "s7",
+      "date": "2026-02-04",
+      "status": "excused"
+    },
+    {
+      "id": "kfslet0",
+      "studentId": "s11",
+      "date": "2026-02-04",
+      "status": "present"
+    },
+    {
+      "id": "n61gjuo",
+      "studentId": "s15",
+      "date": "2026-02-04",
+      "status": "present"
+    },
+    {
+      "id": "dkovw9e",
+      "studentId": "s19",
+      "date": "2026-02-04",
+      "status": "present"
+    },
+    {
+      "id": "wnyvo32",
+      "studentId": "s23",
+      "date": "2026-02-04",
+      "status": "present"
+    },
+    {
+      "id": "x4us5xj",
+      "studentId": "s27",
+      "date": "2026-02-04",
+      "status": "present"
+    },
+    {
+      "id": "at8vi7z",
+      "studentId": "s3",
+      "date": "2026-02-11",
+      "status": "present"
+    },
+    {
+      "id": "t0v3ioa",
+      "studentId": "s7",
+      "date": "2026-02-11",
+      "status": "present"
+    },
+    {
+      "id": "ys4s1rp",
+      "studentId": "s11",
+      "date": "2026-02-11",
+      "status": "absent"
+    },
+    {
+      "id": "plbud3c",
+      "studentId": "s15",
+      "date": "2026-02-11",
+      "status": "present"
+    },
+    {
+      "id": "fswa5v3",
+      "studentId": "s19",
+      "date": "2026-02-11",
+      "status": "present"
+    },
+    {
+      "id": "8vq4ehp",
+      "studentId": "s23",
+      "date": "2026-02-11",
+      "status": "present"
+    },
+    {
+      "id": "536txwd",
+      "studentId": "s27",
+      "date": "2026-02-11",
+      "status": "excused"
+    },
+    {
+      "id": "8paqar2",
+      "studentId": "s3",
+      "date": "2026-02-18",
+      "status": "present"
+    },
+    {
+      "id": "85kk9zy",
+      "studentId": "s7",
+      "date": "2026-02-18",
+      "status": "excused"
+    },
+    {
+      "id": "kwboxhw",
+      "studentId": "s11",
+      "date": "2026-02-18",
+      "status": "present"
+    },
+    {
+      "id": "acczxrg",
+      "studentId": "s15",
+      "date": "2026-02-18",
+      "status": "absent"
+    },
+    {
+      "id": "qu8migl",
+      "studentId": "s19",
+      "date": "2026-02-18",
+      "status": "present"
+    },
+    {
+      "id": "mak5dyi",
+      "studentId": "s23",
+      "date": "2026-02-18",
+      "status": "present"
+    },
+    {
+      "id": "k5x3tcr",
+      "studentId": "s27",
+      "date": "2026-02-18",
+      "status": "present"
+    },
+    {
+      "id": "8vp8s0s",
+      "studentId": "s3",
+      "date": "2026-02-25",
+      "status": "present"
+    },
+    {
+      "id": "r9m6v4a",
+      "studentId": "s7",
+      "date": "2026-02-25",
+      "status": "present"
+    },
+    {
+      "id": "sa3yfrs",
+      "studentId": "s11",
+      "date": "2026-02-25",
+      "status": "present"
+    },
+    {
+      "id": "dhb4nb3",
+      "studentId": "s15",
+      "date": "2026-02-25",
+      "status": "absent"
+    },
+    {
+      "id": "4ovivua",
+      "studentId": "s19",
+      "date": "2026-02-25",
+      "status": "present"
+    },
+    {
+      "id": "60gan40",
+      "studentId": "s23",
+      "date": "2026-02-25",
+      "status": "present"
+    },
+    {
+      "id": "n1ilthm",
+      "studentId": "s27",
+      "date": "2026-02-25",
+      "status": "absent"
+    },
+    {
+      "id": "wgjd9mm",
+      "studentId": "s4",
+      "date": "2025-11-04",
+      "status": "present"
+    },
+    {
+      "id": "763til9",
+      "studentId": "s8",
+      "date": "2025-11-04",
+      "status": "absent"
+    },
+    {
+      "id": "xzai40w",
+      "studentId": "s12",
+      "date": "2025-11-04",
+      "status": "present"
+    },
+    {
+      "id": "kgebzm0",
+      "studentId": "s16",
+      "date": "2025-11-04",
+      "status": "present"
+    },
+    {
+      "id": "3r1r5n2",
+      "studentId": "s20",
+      "date": "2025-11-04",
+      "status": "present"
+    },
+    {
+      "id": "7eknbvv",
+      "studentId": "s24",
+      "date": "2025-11-04",
+      "status": "present"
+    },
+    {
+      "id": "cu5uqkg",
+      "studentId": "s28",
+      "date": "2025-11-04",
+      "status": "present"
+    },
+    {
+      "id": "8m6iib5",
+      "studentId": "s4",
+      "date": "2025-11-11",
+      "status": "present"
+    },
+    {
+      "id": "c8fp11g",
+      "studentId": "s8",
+      "date": "2025-11-11",
+      "status": "present"
+    },
+    {
+      "id": "mlj1da9",
+      "studentId": "s12",
+      "date": "2025-11-11",
+      "status": "absent"
+    },
+    {
+      "id": "qql2e34",
+      "studentId": "s16",
+      "date": "2025-11-11",
+      "status": "absent"
+    },
+    {
+      "id": "rz225ls",
+      "studentId": "s20",
+      "date": "2025-11-11",
+      "status": "absent"
+    },
+    {
+      "id": "0t7nn0s",
+      "studentId": "s24",
+      "date": "2025-11-11",
+      "status": "present"
+    },
+    {
+      "id": "1wn5i13",
+      "studentId": "s28",
+      "date": "2025-11-11",
+      "status": "excused"
+    },
+    {
+      "id": "cc6l8et",
+      "studentId": "s4",
+      "date": "2025-11-18",
+      "status": "present"
+    },
+    {
+      "id": "kg28skw",
+      "studentId": "s8",
+      "date": "2025-11-18",
+      "status": "present"
+    },
+    {
+      "id": "34ovd8d",
+      "studentId": "s12",
+      "date": "2025-11-18",
+      "status": "present"
+    },
+    {
+      "id": "u1us474",
+      "studentId": "s16",
+      "date": "2025-11-18",
+      "status": "present"
+    },
+    {
+      "id": "irx9h4b",
+      "studentId": "s20",
+      "date": "2025-11-18",
+      "status": "present"
+    },
+    {
+      "id": "oe54xdo",
+      "studentId": "s24",
+      "date": "2025-11-18",
+      "status": "present"
+    },
+    {
+      "id": "632p7cu",
+      "studentId": "s28",
+      "date": "2025-11-18",
+      "status": "present"
+    },
+    {
+      "id": "z460cxh",
+      "studentId": "s4",
+      "date": "2025-11-25",
+      "status": "present"
+    },
+    {
+      "id": "s36447y",
+      "studentId": "s8",
+      "date": "2025-11-25",
+      "status": "present"
+    },
+    {
+      "id": "yl43cgb",
+      "studentId": "s12",
+      "date": "2025-11-25",
+      "status": "present"
+    },
+    {
+      "id": "801ahbx",
+      "studentId": "s16",
+      "date": "2025-11-25",
+      "status": "present"
+    },
+    {
+      "id": "wd5q7n7",
+      "studentId": "s20",
+      "date": "2025-11-25",
+      "status": "present"
+    },
+    {
+      "id": "rcb40pk",
+      "studentId": "s24",
+      "date": "2025-11-25",
+      "status": "present"
+    },
+    {
+      "id": "zvas9h7",
+      "studentId": "s28",
+      "date": "2025-11-25",
+      "status": "present"
+    },
+    {
+      "id": "jmvzldl",
+      "studentId": "s4",
+      "date": "2025-12-04",
+      "status": "present"
+    },
+    {
+      "id": "79lcfvt",
+      "studentId": "s8",
+      "date": "2025-12-04",
+      "status": "absent"
+    },
+    {
+      "id": "2l5ukka",
+      "studentId": "s12",
+      "date": "2025-12-04",
+      "status": "excused"
+    },
+    {
+      "id": "ggg0i18",
+      "studentId": "s16",
+      "date": "2025-12-04",
+      "status": "absent"
+    },
+    {
+      "id": "zxxp09m",
+      "studentId": "s20",
+      "date": "2025-12-04",
+      "status": "present"
+    },
+    {
+      "id": "6gz2exp",
+      "studentId": "s24",
+      "date": "2025-12-04",
+      "status": "present"
+    },
+    {
+      "id": "w2cttii",
+      "studentId": "s28",
+      "date": "2025-12-04",
+      "status": "present"
+    },
+    {
+      "id": "xycarfg",
+      "studentId": "s4",
+      "date": "2025-12-11",
+      "status": "excused"
+    },
+    {
+      "id": "1509o60",
+      "studentId": "s8",
+      "date": "2025-12-11",
+      "status": "present"
+    },
+    {
+      "id": "jrzjsti",
+      "studentId": "s12",
+      "date": "2025-12-11",
+      "status": "excused"
+    },
+    {
+      "id": "7ppt8eg",
+      "studentId": "s16",
+      "date": "2025-12-11",
+      "status": "excused"
+    },
+    {
+      "id": "exsypx7",
+      "studentId": "s20",
+      "date": "2025-12-11",
+      "status": "present"
+    },
+    {
+      "id": "ekd6v9u",
+      "studentId": "s24",
+      "date": "2025-12-11",
+      "status": "absent"
+    },
+    {
+      "id": "abhb3aa",
+      "studentId": "s28",
+      "date": "2025-12-11",
+      "status": "present"
+    },
+    {
+      "id": "y7pz7xj",
+      "studentId": "s4",
+      "date": "2025-12-18",
+      "status": "excused"
+    },
+    {
+      "id": "ej16d0x",
+      "studentId": "s8",
+      "date": "2025-12-18",
+      "status": "present"
+    },
+    {
+      "id": "u3opy6i",
+      "studentId": "s12",
+      "date": "2025-12-18",
+      "status": "excused"
+    },
+    {
+      "id": "u1fkzvl",
+      "studentId": "s16",
+      "date": "2025-12-18",
+      "status": "present"
+    },
+    {
+      "id": "8tlfjz5",
+      "studentId": "s20",
+      "date": "2025-12-18",
+      "status": "present"
+    },
+    {
+      "id": "wz54nj1",
+      "studentId": "s24",
+      "date": "2025-12-18",
+      "status": "present"
+    },
+    {
+      "id": "1tia81q",
+      "studentId": "s28",
+      "date": "2025-12-18",
+      "status": "present"
+    },
+    {
+      "id": "2ptbd6j",
+      "studentId": "s4",
+      "date": "2025-12-25",
+      "status": "present"
+    },
+    {
+      "id": "2qyl0tt",
+      "studentId": "s8",
+      "date": "2025-12-25",
+      "status": "excused"
+    },
+    {
+      "id": "djex9ky",
+      "studentId": "s12",
+      "date": "2025-12-25",
+      "status": "present"
+    },
+    {
+      "id": "h5iqatj",
+      "studentId": "s16",
+      "date": "2025-12-25",
+      "status": "present"
+    },
+    {
+      "id": "slfuay3",
+      "studentId": "s20",
+      "date": "2025-12-25",
+      "status": "present"
+    },
+    {
+      "id": "0s70x09",
+      "studentId": "s24",
+      "date": "2025-12-25",
+      "status": "present"
+    },
+    {
+      "id": "13qc9pw",
+      "studentId": "s28",
+      "date": "2025-12-25",
+      "status": "absent"
+    },
+    {
+      "id": "vin2j7q",
+      "studentId": "s4",
+      "date": "2026-01-04",
+      "status": "present"
+    },
+    {
+      "id": "zdha5oe",
+      "studentId": "s8",
+      "date": "2026-01-04",
+      "status": "present"
+    },
+    {
+      "id": "otpvovb",
+      "studentId": "s12",
+      "date": "2026-01-04",
+      "status": "absent"
+    },
+    {
+      "id": "cy4fuqr",
+      "studentId": "s16",
+      "date": "2026-01-04",
+      "status": "present"
+    },
+    {
+      "id": "o8h0i4a",
+      "studentId": "s20",
+      "date": "2026-01-04",
+      "status": "present"
+    },
+    {
+      "id": "23j0y9r",
+      "studentId": "s24",
+      "date": "2026-01-04",
+      "status": "present"
+    },
+    {
+      "id": "o8utpbc",
+      "studentId": "s28",
+      "date": "2026-01-04",
+      "status": "present"
+    },
+    {
+      "id": "1279a9m",
+      "studentId": "s4",
+      "date": "2026-01-11",
+      "status": "absent"
+    },
+    {
+      "id": "b0bbxyz",
+      "studentId": "s8",
+      "date": "2026-01-11",
+      "status": "present"
+    },
+    {
+      "id": "pld70ab",
+      "studentId": "s12",
+      "date": "2026-01-11",
+      "status": "absent"
+    },
+    {
+      "id": "guf21vq",
+      "studentId": "s16",
+      "date": "2026-01-11",
+      "status": "absent"
+    },
+    {
+      "id": "vxvuhfd",
+      "studentId": "s20",
+      "date": "2026-01-11",
+      "status": "excused"
+    },
+    {
+      "id": "ulhhfya",
+      "studentId": "s24",
+      "date": "2026-01-11",
+      "status": "absent"
+    },
+    {
+      "id": "yvr6m9q",
+      "studentId": "s28",
+      "date": "2026-01-11",
+      "status": "present"
+    },
+    {
+      "id": "1j1rgnx",
+      "studentId": "s4",
+      "date": "2026-01-18",
+      "status": "present"
+    },
+    {
+      "id": "7xlm73r",
+      "studentId": "s8",
+      "date": "2026-01-18",
+      "status": "present"
+    },
+    {
+      "id": "g01b5rr",
+      "studentId": "s12",
+      "date": "2026-01-18",
+      "status": "present"
+    },
+    {
+      "id": "y82dj06",
+      "studentId": "s16",
+      "date": "2026-01-18",
+      "status": "present"
+    },
+    {
+      "id": "i139u1a",
+      "studentId": "s20",
+      "date": "2026-01-18",
+      "status": "present"
+    },
+    {
+      "id": "smesihn",
+      "studentId": "s24",
+      "date": "2026-01-18",
+      "status": "absent"
+    },
+    {
+      "id": "c1luese",
+      "studentId": "s28",
+      "date": "2026-01-18",
+      "status": "present"
+    },
+    {
+      "id": "klsei1c",
+      "studentId": "s4",
+      "date": "2026-01-25",
+      "status": "absent"
+    },
+    {
+      "id": "st0c3uu",
+      "studentId": "s8",
+      "date": "2026-01-25",
+      "status": "present"
+    },
+    {
+      "id": "7qmlq1t",
+      "studentId": "s12",
+      "date": "2026-01-25",
+      "status": "excused"
+    },
+    {
+      "id": "drycj5l",
+      "studentId": "s16",
+      "date": "2026-01-25",
+      "status": "present"
+    },
+    {
+      "id": "i4tnjyo",
+      "studentId": "s20",
+      "date": "2026-01-25",
+      "status": "present"
+    },
+    {
+      "id": "9uwzptd",
+      "studentId": "s24",
+      "date": "2026-01-25",
+      "status": "present"
+    },
+    {
+      "id": "as2q76e",
+      "studentId": "s28",
+      "date": "2026-01-25",
+      "status": "present"
+    },
+    {
+      "id": "gb3mzc7",
+      "studentId": "s4",
+      "date": "2026-02-04",
+      "status": "present"
+    },
+    {
+      "id": "mmx2sfa",
+      "studentId": "s8",
+      "date": "2026-02-04",
+      "status": "present"
+    },
+    {
+      "id": "6q18emx",
+      "studentId": "s12",
+      "date": "2026-02-04",
+      "status": "present"
+    },
+    {
+      "id": "8di3vod",
+      "studentId": "s16",
+      "date": "2026-02-04",
+      "status": "excused"
+    },
+    {
+      "id": "v7o5cm7",
+      "studentId": "s20",
+      "date": "2026-02-04",
+      "status": "excused"
+    },
+    {
+      "id": "tfynzvm",
+      "studentId": "s24",
+      "date": "2026-02-04",
+      "status": "present"
+    },
+    {
+      "id": "vvhdo7f",
+      "studentId": "s28",
+      "date": "2026-02-04",
+      "status": "absent"
+    },
+    {
+      "id": "kt01vf3",
+      "studentId": "s4",
+      "date": "2026-02-11",
+      "status": "present"
+    },
+    {
+      "id": "mmlo494",
+      "studentId": "s8",
+      "date": "2026-02-11",
+      "status": "excused"
+    },
+    {
+      "id": "68m6wjh",
+      "studentId": "s12",
+      "date": "2026-02-11",
+      "status": "present"
+    },
+    {
+      "id": "q7m96bl",
+      "studentId": "s16",
+      "date": "2026-02-11",
+      "status": "absent"
+    },
+    {
+      "id": "0dlmggx",
+      "studentId": "s20",
+      "date": "2026-02-11",
+      "status": "present"
+    },
+    {
+      "id": "ka8dx2t",
+      "studentId": "s24",
+      "date": "2026-02-11",
+      "status": "present"
+    },
+    {
+      "id": "tskksij",
+      "studentId": "s28",
+      "date": "2026-02-11",
+      "status": "present"
+    },
+    {
+      "id": "qtxhfc8",
+      "studentId": "s4",
+      "date": "2026-02-18",
+      "status": "present"
+    },
+    {
+      "id": "1n4xexz",
+      "studentId": "s8",
+      "date": "2026-02-18",
+      "status": "present"
+    },
+    {
+      "id": "mj65uwh",
+      "studentId": "s12",
+      "date": "2026-02-18",
+      "status": "present"
+    },
+    {
+      "id": "k2d6kjh",
+      "studentId": "s16",
+      "date": "2026-02-18",
+      "status": "present"
+    },
+    {
+      "id": "a05khux",
+      "studentId": "s20",
+      "date": "2026-02-18",
+      "status": "absent"
+    },
+    {
+      "id": "heu9q0k",
+      "studentId": "s24",
+      "date": "2026-02-18",
+      "status": "present"
+    },
+    {
+      "id": "agc7xgt",
+      "studentId": "s28",
+      "date": "2026-02-18",
+      "status": "present"
+    },
+    {
+      "id": "yqku0yv",
+      "studentId": "s4",
+      "date": "2026-02-25",
+      "status": "absent"
+    },
+    {
+      "id": "785a5iy",
+      "studentId": "s8",
+      "date": "2026-02-25",
+      "status": "present"
+    },
+    {
+      "id": "kvr7u5o",
+      "studentId": "s12",
+      "date": "2026-02-25",
+      "status": "present"
+    },
+    {
+      "id": "d69ld0j",
+      "studentId": "s16",
+      "date": "2026-02-25",
+      "status": "present"
+    },
+    {
+      "id": "uh76sly",
+      "studentId": "s20",
+      "date": "2026-02-25",
+      "status": "present"
+    },
+    {
+      "id": "z2yozjb",
+      "studentId": "s24",
+      "date": "2026-02-25",
+      "status": "present"
+    },
+    {
+      "id": "d0mgfk6",
+      "studentId": "s28",
+      "date": "2026-02-25",
+      "status": "present"
+    }
+  ],
+  "exams": [
+    {
+      "id": "6opgl91",
+      "title": "امتحان شهر 11",
+      "date": "2025-11-25",
+      "groupId": "g1",
+      "maxScore": 20,
+      "passingScore": 10
+    },
+    {
+      "id": "azejh5w",
+      "title": "امتحان شهر 12",
+      "date": "2025-12-25",
+      "groupId": "g1",
+      "maxScore": 20,
+      "passingScore": 10
+    },
+    {
+      "id": "qvxinbd",
+      "title": "امتحان شهر 1",
+      "date": "2026-01-25",
+      "groupId": "g1",
+      "maxScore": 20,
+      "passingScore": 10
+    },
+    {
+      "id": "x6mju44",
+      "title": "امتحان شهر 2",
+      "date": "2026-02-25",
+      "groupId": "g1",
+      "maxScore": 20,
+      "passingScore": 10
+    },
+    {
+      "id": "74l22qa",
+      "title": "امتحان شهر 11",
+      "date": "2025-11-25",
+      "groupId": "g2",
+      "maxScore": 20,
+      "passingScore": 10
+    },
+    {
+      "id": "6a1fq1c",
+      "title": "امتحان شهر 12",
+      "date": "2025-12-25",
+      "groupId": "g2",
+      "maxScore": 20,
+      "passingScore": 10
+    },
+    {
+      "id": "gjuwdur",
+      "title": "امتحان شهر 1",
+      "date": "2026-01-25",
+      "groupId": "g2",
+      "maxScore": 20,
+      "passingScore": 10
+    },
+    {
+      "id": "gszsj3o",
+      "title": "امتحان شهر 2",
+      "date": "2026-02-25",
+      "groupId": "g2",
+      "maxScore": 20,
+      "passingScore": 10
+    },
+    {
+      "id": "y1w3ykn",
+      "title": "امتحان شهر 11",
+      "date": "2025-11-25",
+      "groupId": "g3",
+      "maxScore": 20,
+      "passingScore": 10
+    },
+    {
+      "id": "0yu7hp3",
+      "title": "امتحان شهر 12",
+      "date": "2025-12-25",
+      "groupId": "g3",
+      "maxScore": 20,
+      "passingScore": 10
+    },
+    {
+      "id": "2ppbpey",
+      "title": "امتحان شهر 1",
+      "date": "2026-01-25",
+      "groupId": "g3",
+      "maxScore": 20,
+      "passingScore": 10
+    },
+    {
+      "id": "h0f8trl",
+      "title": "امتحان شهر 2",
+      "date": "2026-02-25",
+      "groupId": "g3",
+      "maxScore": 20,
+      "passingScore": 10
+    },
+    {
+      "id": "vnchbls",
+      "title": "امتحان شهر 11",
+      "date": "2025-11-25",
+      "groupId": "g4",
+      "maxScore": 20,
+      "passingScore": 10
+    },
+    {
+      "id": "75qbvt4",
+      "title": "امتحان شهر 12",
+      "date": "2025-12-25",
+      "groupId": "g4",
+      "maxScore": 20,
+      "passingScore": 10
+    },
+    {
+      "id": "lp0ips3",
+      "title": "امتحان شهر 1",
+      "date": "2026-01-25",
+      "groupId": "g4",
+      "maxScore": 20,
+      "passingScore": 10
+    },
+    {
+      "id": "zl08x2k",
+      "title": "امتحان شهر 2",
+      "date": "2026-02-25",
+      "groupId": "g4",
+      "maxScore": 20,
+      "passingScore": 10
+    }
+  ],
+  "examResults": [
+    {
+      "id": "8jpi7o6",
+      "examId": "6opgl91",
+      "studentId": "s1",
+      "score": 16,
+      "notes": ""
+    },
+    {
+      "id": "s46cb22",
+      "examId": "6opgl91",
+      "studentId": "s5",
+      "score": 17,
+      "notes": ""
+    },
+    {
+      "id": "yy2kmer",
+      "examId": "6opgl91",
+      "studentId": "s13",
+      "score": 17,
+      "notes": ""
+    },
+    {
+      "id": "o6an9li",
+      "examId": "6opgl91",
+      "studentId": "s17",
+      "score": 17,
+      "notes": ""
+    },
+    {
+      "id": "4p8317f",
+      "examId": "6opgl91",
+      "studentId": "s21",
+      "score": 11,
+      "notes": ""
+    },
+    {
+      "id": "ilavxod",
+      "examId": "6opgl91",
+      "studentId": "s25",
+      "score": 13,
+      "notes": ""
+    },
+    {
+      "id": "jxomlus",
+      "examId": "6opgl91",
+      "studentId": "s29",
+      "score": 15,
+      "notes": ""
+    },
+    {
+      "id": "fefmd5j",
+      "examId": "azejh5w",
+      "studentId": "s1",
+      "score": 13,
+      "notes": ""
+    },
+    {
+      "id": "gi6rn1s",
+      "examId": "azejh5w",
+      "studentId": "s5",
+      "score": 17,
+      "notes": ""
+    },
+    {
+      "id": "2k0uak8",
+      "examId": "azejh5w",
+      "studentId": "s9",
+      "score": 13,
+      "notes": ""
+    },
+    {
+      "id": "htavmbg",
+      "examId": "azejh5w",
+      "studentId": "s13",
+      "score": 15,
+      "notes": ""
+    },
+    {
+      "id": "95ozyex",
+      "examId": "azejh5w",
+      "studentId": "s17",
+      "score": 18,
+      "notes": ""
+    },
+    {
+      "id": "ncht5e1",
+      "examId": "azejh5w",
+      "studentId": "s21",
+      "score": 14,
+      "notes": ""
+    },
+    {
+      "id": "62bt4if",
+      "examId": "azejh5w",
+      "studentId": "s25",
+      "score": 14,
+      "notes": ""
+    },
+    {
+      "id": "p5gxofu",
+      "examId": "azejh5w",
+      "studentId": "s29",
+      "score": 11,
+      "notes": ""
+    },
+    {
+      "id": "4lfrzxr",
+      "examId": "qvxinbd",
+      "studentId": "s1",
+      "score": 15,
+      "notes": ""
+    },
+    {
+      "id": "a3aspo2",
+      "examId": "qvxinbd",
+      "studentId": "s5",
+      "score": 15,
+      "notes": ""
+    },
+    {
+      "id": "wwo436y",
+      "examId": "qvxinbd",
+      "studentId": "s13",
+      "score": 18,
+      "notes": ""
+    },
+    {
+      "id": "p8ff9t4",
+      "examId": "qvxinbd",
+      "studentId": "s17",
+      "score": 14,
+      "notes": ""
+    },
+    {
+      "id": "jdhgoqu",
+      "examId": "qvxinbd",
+      "studentId": "s21",
+      "score": 13,
+      "notes": ""
+    },
+    {
+      "id": "myhqq8x",
+      "examId": "qvxinbd",
+      "studentId": "s25",
+      "score": 12,
+      "notes": ""
+    },
+    {
+      "id": "y6sfx62",
+      "examId": "qvxinbd",
+      "studentId": "s29",
+      "score": 17,
+      "notes": ""
+    },
+    {
+      "id": "qha2f8d",
+      "examId": "x6mju44",
+      "studentId": "s1",
+      "score": 10,
+      "notes": ""
+    },
+    {
+      "id": "bciz58o",
+      "examId": "x6mju44",
+      "studentId": "s5",
+      "score": 16,
+      "notes": ""
+    },
+    {
+      "id": "rnc5qeb",
+      "examId": "x6mju44",
+      "studentId": "s9",
+      "score": 11,
+      "notes": ""
+    },
+    {
+      "id": "3dt1omq",
+      "examId": "x6mju44",
+      "studentId": "s13",
+      "score": 20,
+      "notes": ""
+    },
+    {
+      "id": "orp2gx0",
+      "examId": "x6mju44",
+      "studentId": "s17",
+      "score": 17,
+      "notes": ""
+    },
+    {
+      "id": "somvwpd",
+      "examId": "x6mju44",
+      "studentId": "s21",
+      "score": 19,
+      "notes": ""
+    },
+    {
+      "id": "tzqh9bd",
+      "examId": "x6mju44",
+      "studentId": "s25",
+      "score": 14,
+      "notes": ""
+    },
+    {
+      "id": "pve5qnh",
+      "examId": "x6mju44",
+      "studentId": "s29",
+      "score": 10,
+      "notes": ""
+    },
+    {
+      "id": "hmd1c8j",
+      "examId": "74l22qa",
+      "studentId": "s2",
+      "score": 19,
+      "notes": ""
+    },
+    {
+      "id": "jol2m5j",
+      "examId": "74l22qa",
+      "studentId": "s6",
+      "score": 12,
+      "notes": ""
+    },
+    {
+      "id": "33uu3l0",
+      "examId": "74l22qa",
+      "studentId": "s10",
+      "score": 15,
+      "notes": ""
+    },
+    {
+      "id": "bgr6z2o",
+      "examId": "74l22qa",
+      "studentId": "s14",
+      "score": 12,
+      "notes": ""
+    },
+    {
+      "id": "pai7zm1",
+      "examId": "74l22qa",
+      "studentId": "s22",
+      "score": 14,
+      "notes": ""
+    },
+    {
+      "id": "1gttl5q",
+      "examId": "74l22qa",
+      "studentId": "s26",
+      "score": 12,
+      "notes": ""
+    },
+    {
+      "id": "4vpg781",
+      "examId": "6a1fq1c",
+      "studentId": "s2",
+      "score": 14,
+      "notes": ""
+    },
+    {
+      "id": "ykcoggf",
+      "examId": "6a1fq1c",
+      "studentId": "s6",
+      "score": 20,
+      "notes": ""
+    },
+    {
+      "id": "nqwvcb4",
+      "examId": "6a1fq1c",
+      "studentId": "s10",
+      "score": 13,
+      "notes": ""
+    },
+    {
+      "id": "rsicg2c",
+      "examId": "6a1fq1c",
+      "studentId": "s14",
+      "score": 15,
+      "notes": ""
+    },
+    {
+      "id": "18c9v9a",
+      "examId": "6a1fq1c",
+      "studentId": "s18",
+      "score": 16,
+      "notes": ""
+    },
+    {
+      "id": "l2qug9b",
+      "examId": "6a1fq1c",
+      "studentId": "s22",
+      "score": 15,
+      "notes": ""
+    },
+    {
+      "id": "kss1wub",
+      "examId": "6a1fq1c",
+      "studentId": "s26",
+      "score": 20,
+      "notes": ""
+    },
+    {
+      "id": "cn3jwuj",
+      "examId": "gjuwdur",
+      "studentId": "s2",
+      "score": 13,
+      "notes": ""
+    },
+    {
+      "id": "jcc7tb4",
+      "examId": "gjuwdur",
+      "studentId": "s6",
+      "score": 18,
+      "notes": ""
+    },
+    {
+      "id": "jtzngs7",
+      "examId": "gjuwdur",
+      "studentId": "s14",
+      "score": 13,
+      "notes": ""
+    },
+    {
+      "id": "5t11jil",
+      "examId": "gjuwdur",
+      "studentId": "s18",
+      "score": 12,
+      "notes": ""
+    },
+    {
+      "id": "r9nk593",
+      "examId": "gjuwdur",
+      "studentId": "s22",
+      "score": 10,
+      "notes": ""
+    },
+    {
+      "id": "75ab4lg",
+      "examId": "gjuwdur",
+      "studentId": "s26",
+      "score": 14,
+      "notes": ""
+    },
+    {
+      "id": "pxt2iim",
+      "examId": "gjuwdur",
+      "studentId": "s30",
+      "score": 12,
+      "notes": ""
+    },
+    {
+      "id": "gthikcw",
+      "examId": "gszsj3o",
+      "studentId": "s2",
+      "score": 14,
+      "notes": ""
+    },
+    {
+      "id": "dulc1ff",
+      "examId": "gszsj3o",
+      "studentId": "s6",
+      "score": 16,
+      "notes": ""
+    },
+    {
+      "id": "guemua5",
+      "examId": "gszsj3o",
+      "studentId": "s10",
+      "score": 15,
+      "notes": ""
+    },
+    {
+      "id": "i62g7h1",
+      "examId": "gszsj3o",
+      "studentId": "s14",
+      "score": 19,
+      "notes": ""
+    },
+    {
+      "id": "9uutjzs",
+      "examId": "gszsj3o",
+      "studentId": "s18",
+      "score": 12,
+      "notes": ""
+    },
+    {
+      "id": "745spze",
+      "examId": "gszsj3o",
+      "studentId": "s26",
+      "score": 17,
+      "notes": ""
+    },
+    {
+      "id": "aac765k",
+      "examId": "y1w3ykn",
+      "studentId": "s3",
+      "score": 15,
+      "notes": ""
+    },
+    {
+      "id": "wi1wic4",
+      "examId": "y1w3ykn",
+      "studentId": "s7",
+      "score": 10,
+      "notes": ""
+    },
+    {
+      "id": "7h6py3q",
+      "examId": "y1w3ykn",
+      "studentId": "s11",
+      "score": 12,
+      "notes": ""
+    },
+    {
+      "id": "a6b3u37",
+      "examId": "y1w3ykn",
+      "studentId": "s23",
+      "score": 18,
+      "notes": ""
+    },
+    {
+      "id": "k0jm9t3",
+      "examId": "y1w3ykn",
+      "studentId": "s27",
+      "score": 19,
+      "notes": ""
+    },
+    {
+      "id": "607jbiv",
+      "examId": "0yu7hp3",
+      "studentId": "s3",
+      "score": 15,
+      "notes": ""
+    },
+    {
+      "id": "pbqgf8k",
+      "examId": "0yu7hp3",
+      "studentId": "s7",
+      "score": 16,
+      "notes": ""
+    },
+    {
+      "id": "b9wzerr",
+      "examId": "0yu7hp3",
+      "studentId": "s11",
+      "score": 12,
+      "notes": ""
+    },
+    {
+      "id": "f7tfze0",
+      "examId": "0yu7hp3",
+      "studentId": "s15",
+      "score": 12,
+      "notes": ""
+    },
+    {
+      "id": "p4ve7td",
+      "examId": "0yu7hp3",
+      "studentId": "s19",
+      "score": 18,
+      "notes": ""
+    },
+    {
+      "id": "8e9k2zf",
+      "examId": "0yu7hp3",
+      "studentId": "s23",
+      "score": 14,
+      "notes": ""
+    },
+    {
+      "id": "mm6b0ro",
+      "examId": "0yu7hp3",
+      "studentId": "s27",
+      "score": 13,
+      "notes": ""
+    },
+    {
+      "id": "97zzgdu",
+      "examId": "2ppbpey",
+      "studentId": "s7",
+      "score": 15,
+      "notes": ""
+    },
+    {
+      "id": "tjkla8t",
+      "examId": "2ppbpey",
+      "studentId": "s11",
+      "score": 20,
+      "notes": ""
+    },
+    {
+      "id": "olymqp5",
+      "examId": "2ppbpey",
+      "studentId": "s15",
+      "score": 12,
+      "notes": ""
+    },
+    {
+      "id": "14wn55d",
+      "examId": "2ppbpey",
+      "studentId": "s19",
+      "score": 20,
+      "notes": ""
+    },
+    {
+      "id": "7f29s8f",
+      "examId": "2ppbpey",
+      "studentId": "s23",
+      "score": 11,
+      "notes": ""
+    },
+    {
+      "id": "fjylooa",
+      "examId": "2ppbpey",
+      "studentId": "s27",
+      "score": 13,
+      "notes": ""
+    },
+    {
+      "id": "hf11ia6",
+      "examId": "h0f8trl",
+      "studentId": "s7",
+      "score": 16,
+      "notes": ""
+    },
+    {
+      "id": "7fqlxhe",
+      "examId": "h0f8trl",
+      "studentId": "s11",
+      "score": 17,
+      "notes": ""
+    },
+    {
+      "id": "kc0fdld",
+      "examId": "h0f8trl",
+      "studentId": "s15",
+      "score": 18,
+      "notes": ""
+    },
+    {
+      "id": "mxfixi0",
+      "examId": "h0f8trl",
+      "studentId": "s19",
+      "score": 15,
+      "notes": ""
+    },
+    {
+      "id": "2l3mcd2",
+      "examId": "h0f8trl",
+      "studentId": "s23",
+      "score": 18,
+      "notes": ""
+    },
+    {
+      "id": "ewqymdu",
+      "examId": "h0f8trl",
+      "studentId": "s27",
+      "score": 20,
+      "notes": ""
+    },
+    {
+      "id": "lzdoxo7",
+      "examId": "vnchbls",
+      "studentId": "s4",
+      "score": 17,
+      "notes": ""
+    },
+    {
+      "id": "xvmlinx",
+      "examId": "vnchbls",
+      "studentId": "s8",
+      "score": 17,
+      "notes": ""
+    },
+    {
+      "id": "htuo6dp",
+      "examId": "vnchbls",
+      "studentId": "s16",
+      "score": 14,
+      "notes": ""
+    },
+    {
+      "id": "v3o2ztv",
+      "examId": "vnchbls",
+      "studentId": "s20",
+      "score": 12,
+      "notes": ""
+    },
+    {
+      "id": "dtjjdo4",
+      "examId": "vnchbls",
+      "studentId": "s24",
+      "score": 20,
+      "notes": ""
+    },
+    {
+      "id": "msolxd9",
+      "examId": "vnchbls",
+      "studentId": "s28",
+      "score": 15,
+      "notes": ""
+    },
+    {
+      "id": "kcbgd0c",
+      "examId": "75qbvt4",
+      "studentId": "s4",
+      "score": 16,
+      "notes": ""
+    },
+    {
+      "id": "f4x2ywq",
+      "examId": "75qbvt4",
+      "studentId": "s16",
+      "score": 17,
+      "notes": ""
+    },
+    {
+      "id": "ppl51er",
+      "examId": "75qbvt4",
+      "studentId": "s20",
+      "score": 13,
+      "notes": ""
+    },
+    {
+      "id": "882csxj",
+      "examId": "75qbvt4",
+      "studentId": "s24",
+      "score": 15,
+      "notes": ""
+    },
+    {
+      "id": "in61q7v",
+      "examId": "75qbvt4",
+      "studentId": "s28",
+      "score": 10,
+      "notes": ""
+    },
+    {
+      "id": "6tlnwgk",
+      "examId": "lp0ips3",
+      "studentId": "s4",
+      "score": 17,
+      "notes": ""
+    },
+    {
+      "id": "47hzy2f",
+      "examId": "lp0ips3",
+      "studentId": "s8",
+      "score": 19,
+      "notes": ""
+    },
+    {
+      "id": "8zc7cha",
+      "examId": "lp0ips3",
+      "studentId": "s12",
+      "score": 16,
+      "notes": ""
+    },
+    {
+      "id": "giyef44",
+      "examId": "lp0ips3",
+      "studentId": "s16",
+      "score": 15,
+      "notes": ""
+    },
+    {
+      "id": "sawzla3",
+      "examId": "lp0ips3",
+      "studentId": "s20",
+      "score": 18,
+      "notes": ""
+    },
+    {
+      "id": "08gwe2l",
+      "examId": "lp0ips3",
+      "studentId": "s24",
+      "score": 19,
+      "notes": ""
+    },
+    {
+      "id": "n8m44t0",
+      "examId": "lp0ips3",
+      "studentId": "s28",
+      "score": 11,
+      "notes": ""
+    },
+    {
+      "id": "7ovwc48",
+      "examId": "zl08x2k",
+      "studentId": "s4",
+      "score": 17,
+      "notes": ""
+    },
+    {
+      "id": "kmptcwm",
+      "examId": "zl08x2k",
+      "studentId": "s8",
+      "score": 18,
+      "notes": ""
+    },
+    {
+      "id": "o4jzhlk",
+      "examId": "zl08x2k",
+      "studentId": "s12",
+      "score": 19,
+      "notes": ""
+    },
+    {
+      "id": "sve8dqk",
+      "examId": "zl08x2k",
+      "studentId": "s16",
+      "score": 14,
+      "notes": ""
+    },
+    {
+      "id": "ka7li6e",
+      "examId": "zl08x2k",
+      "studentId": "s20",
+      "score": 19,
+      "notes": ""
+    },
+    {
+      "id": "6qmam25",
+      "examId": "zl08x2k",
+      "studentId": "s24",
+      "score": 18,
+      "notes": ""
+    },
+    {
+      "id": "w0fy6fq",
+      "examId": "zl08x2k",
+      "studentId": "s28",
+      "score": 17,
+      "notes": ""
+    }
+  ],
+  "sessions": [
+    {
+      "id": "17xbw67",
+      "groupId": "g1",
+      "date": "2025-11-04",
+      "topic": "الدرس 1 - فيزياء",
+      "homework": "واجب الدرس 1"
+    },
+    {
+      "id": "rkh9fx9",
+      "groupId": "g1",
+      "date": "2025-11-11",
+      "topic": "الدرس 2 - فيزياء",
+      "homework": "واجب الدرس 2"
+    },
+    {
+      "id": "2uylt2b",
+      "groupId": "g1",
+      "date": "2025-11-18",
+      "topic": "الدرس 3 - فيزياء",
+      "homework": "واجب الدرس 3"
+    },
+    {
+      "id": "2mat18w",
+      "groupId": "g1",
+      "date": "2025-11-25",
+      "topic": "الدرس 4 - فيزياء",
+      "homework": "واجب الدرس 4"
+    },
+    {
+      "id": "zealo45",
+      "groupId": "g1",
+      "date": "2025-12-04",
+      "topic": "الدرس 1 - فيزياء",
+      "homework": "واجب الدرس 1"
+    },
+    {
+      "id": "zwj7uyj",
+      "groupId": "g1",
+      "date": "2025-12-11",
+      "topic": "الدرس 2 - فيزياء",
+      "homework": "واجب الدرس 2"
+    },
+    {
+      "id": "6cm35pu",
+      "groupId": "g1",
+      "date": "2025-12-18",
+      "topic": "الدرس 3 - فيزياء",
+      "homework": "واجب الدرس 3"
+    },
+    {
+      "id": "x22npk9",
+      "groupId": "g1",
+      "date": "2025-12-25",
+      "topic": "الدرس 4 - فيزياء",
+      "homework": "واجب الدرس 4"
+    },
+    {
+      "id": "jtejn5j",
+      "groupId": "g1",
+      "date": "2026-01-04",
+      "topic": "الدرس 1 - فيزياء",
+      "homework": "واجب الدرس 1"
+    },
+    {
+      "id": "3v9w5tw",
+      "groupId": "g1",
+      "date": "2026-01-11",
+      "topic": "الدرس 2 - فيزياء",
+      "homework": "واجب الدرس 2"
+    },
+    {
+      "id": "8s8tshn",
+      "groupId": "g1",
+      "date": "2026-01-18",
+      "topic": "الدرس 3 - فيزياء",
+      "homework": "واجب الدرس 3"
+    },
+    {
+      "id": "r88gmup",
+      "groupId": "g1",
+      "date": "2026-01-25",
+      "topic": "الدرس 4 - فيزياء",
+      "homework": "واجب الدرس 4"
+    },
+    {
+      "id": "kidbnxt",
+      "groupId": "g1",
+      "date": "2026-02-04",
+      "topic": "الدرس 1 - فيزياء",
+      "homework": "واجب الدرس 1"
+    },
+    {
+      "id": "tkl4qvb",
+      "groupId": "g1",
+      "date": "2026-02-11",
+      "topic": "الدرس 2 - فيزياء",
+      "homework": "واجب الدرس 2"
+    },
+    {
+      "id": "vd6ikg0",
+      "groupId": "g1",
+      "date": "2026-02-18",
+      "topic": "الدرس 3 - فيزياء",
+      "homework": "واجب الدرس 3"
+    },
+    {
+      "id": "qp65isx",
+      "groupId": "g1",
+      "date": "2026-02-25",
+      "topic": "الدرس 4 - فيزياء",
+      "homework": "واجب الدرس 4"
+    },
+    {
+      "id": "skt9xyc",
+      "groupId": "g2",
+      "date": "2025-11-04",
+      "topic": "الدرس 1 - كيمياء",
+      "homework": "واجب الدرس 1"
+    },
+    {
+      "id": "n22xuep",
+      "groupId": "g2",
+      "date": "2025-11-11",
+      "topic": "الدرس 2 - كيمياء",
+      "homework": "واجب الدرس 2"
+    },
+    {
+      "id": "jiszabg",
+      "groupId": "g2",
+      "date": "2025-11-18",
+      "topic": "الدرس 3 - كيمياء",
+      "homework": "واجب الدرس 3"
+    },
+    {
+      "id": "xzfhqgz",
+      "groupId": "g2",
+      "date": "2025-11-25",
+      "topic": "الدرس 4 - كيمياء",
+      "homework": "واجب الدرس 4"
+    },
+    {
+      "id": "30305b3",
+      "groupId": "g2",
+      "date": "2025-12-04",
+      "topic": "الدرس 1 - كيمياء",
+      "homework": "واجب الدرس 1"
+    },
+    {
+      "id": "d8n76zo",
+      "groupId": "g2",
+      "date": "2025-12-11",
+      "topic": "الدرس 2 - كيمياء",
+      "homework": "واجب الدرس 2"
+    },
+    {
+      "id": "22xrsm9",
+      "groupId": "g2",
+      "date": "2025-12-18",
+      "topic": "الدرس 3 - كيمياء",
+      "homework": "واجب الدرس 3"
+    },
+    {
+      "id": "sm4fd9f",
+      "groupId": "g2",
+      "date": "2025-12-25",
+      "topic": "الدرس 4 - كيمياء",
+      "homework": "واجب الدرس 4"
+    },
+    {
+      "id": "pe8eama",
+      "groupId": "g2",
+      "date": "2026-01-04",
+      "topic": "الدرس 1 - كيمياء",
+      "homework": "واجب الدرس 1"
+    },
+    {
+      "id": "qag9a77",
+      "groupId": "g2",
+      "date": "2026-01-11",
+      "topic": "الدرس 2 - كيمياء",
+      "homework": "واجب الدرس 2"
+    },
+    {
+      "id": "svf6ypj",
+      "groupId": "g2",
+      "date": "2026-01-18",
+      "topic": "الدرس 3 - كيمياء",
+      "homework": "واجب الدرس 3"
+    },
+    {
+      "id": "zpktm49",
+      "groupId": "g2",
+      "date": "2026-01-25",
+      "topic": "الدرس 4 - كيمياء",
+      "homework": "واجب الدرس 4"
+    },
+    {
+      "id": "rcao7ux",
+      "groupId": "g2",
+      "date": "2026-02-04",
+      "topic": "الدرس 1 - كيمياء",
+      "homework": "واجب الدرس 1"
+    },
+    {
+      "id": "iex8ggm",
+      "groupId": "g2",
+      "date": "2026-02-11",
+      "topic": "الدرس 2 - كيمياء",
+      "homework": "واجب الدرس 2"
+    },
+    {
+      "id": "e0y4cqt",
+      "groupId": "g2",
+      "date": "2026-02-18",
+      "topic": "الدرس 3 - كيمياء",
+      "homework": "واجب الدرس 3"
+    },
+    {
+      "id": "0elnu7t",
+      "groupId": "g2",
+      "date": "2026-02-25",
+      "topic": "الدرس 4 - كيمياء",
+      "homework": "واجب الدرس 4"
+    },
+    {
+      "id": "ingj21s",
+      "groupId": "g3",
+      "date": "2025-11-04",
+      "topic": "الدرس 1 - أحياء",
+      "homework": "واجب الدرس 1"
+    },
+    {
+      "id": "zate9nd",
+      "groupId": "g3",
+      "date": "2025-11-11",
+      "topic": "الدرس 2 - أحياء",
+      "homework": "واجب الدرس 2"
+    },
+    {
+      "id": "xshmh6s",
+      "groupId": "g3",
+      "date": "2025-11-18",
+      "topic": "الدرس 3 - أحياء",
+      "homework": "واجب الدرس 3"
+    },
+    {
+      "id": "89jh6yz",
+      "groupId": "g3",
+      "date": "2025-11-25",
+      "topic": "الدرس 4 - أحياء",
+      "homework": "واجب الدرس 4"
+    },
+    {
+      "id": "v2mg8f1",
+      "groupId": "g3",
+      "date": "2025-12-04",
+      "topic": "الدرس 1 - أحياء",
+      "homework": "واجب الدرس 1"
+    },
+    {
+      "id": "gkq7y9l",
+      "groupId": "g3",
+      "date": "2025-12-11",
+      "topic": "الدرس 2 - أحياء",
+      "homework": "واجب الدرس 2"
+    },
+    {
+      "id": "wmte561",
+      "groupId": "g3",
+      "date": "2025-12-18",
+      "topic": "الدرس 3 - أحياء",
+      "homework": "واجب الدرس 3"
+    },
+    {
+      "id": "y4l99n5",
+      "groupId": "g3",
+      "date": "2025-12-25",
+      "topic": "الدرس 4 - أحياء",
+      "homework": "واجب الدرس 4"
+    },
+    {
+      "id": "57p33az",
+      "groupId": "g3",
+      "date": "2026-01-04",
+      "topic": "الدرس 1 - أحياء",
+      "homework": "واجب الدرس 1"
+    },
+    {
+      "id": "q0asbiy",
+      "groupId": "g3",
+      "date": "2026-01-11",
+      "topic": "الدرس 2 - أحياء",
+      "homework": "واجب الدرس 2"
+    },
+    {
+      "id": "5xxn4l8",
+      "groupId": "g3",
+      "date": "2026-01-18",
+      "topic": "الدرس 3 - أحياء",
+      "homework": "واجب الدرس 3"
+    },
+    {
+      "id": "740mf07",
+      "groupId": "g3",
+      "date": "2026-01-25",
+      "topic": "الدرس 4 - أحياء",
+      "homework": "واجب الدرس 4"
+    },
+    {
+      "id": "4bsuz12",
+      "groupId": "g3",
+      "date": "2026-02-04",
+      "topic": "الدرس 1 - أحياء",
+      "homework": "واجب الدرس 1"
+    },
+    {
+      "id": "xwswf93",
+      "groupId": "g3",
+      "date": "2026-02-11",
+      "topic": "الدرس 2 - أحياء",
+      "homework": "واجب الدرس 2"
+    },
+    {
+      "id": "y8eguvl",
+      "groupId": "g3",
+      "date": "2026-02-18",
+      "topic": "الدرس 3 - أحياء",
+      "homework": "واجب الدرس 3"
+    },
+    {
+      "id": "sp3gns1",
+      "groupId": "g3",
+      "date": "2026-02-25",
+      "topic": "الدرس 4 - أحياء",
+      "homework": "واجب الدرس 4"
+    },
+    {
+      "id": "ad78aa7",
+      "groupId": "g4",
+      "date": "2025-11-04",
+      "topic": "الدرس 1 - علوم",
+      "homework": "واجب الدرس 1"
+    },
+    {
+      "id": "i7qve9m",
+      "groupId": "g4",
+      "date": "2025-11-11",
+      "topic": "الدرس 2 - علوم",
+      "homework": "واجب الدرس 2"
+    },
+    {
+      "id": "vfettp6",
+      "groupId": "g4",
+      "date": "2025-11-18",
+      "topic": "الدرس 3 - علوم",
+      "homework": "واجب الدرس 3"
+    },
+    {
+      "id": "7grorgf",
+      "groupId": "g4",
+      "date": "2025-11-25",
+      "topic": "الدرس 4 - علوم",
+      "homework": "واجب الدرس 4"
+    },
+    {
+      "id": "d9mr2iy",
+      "groupId": "g4",
+      "date": "2025-12-04",
+      "topic": "الدرس 1 - علوم",
+      "homework": "واجب الدرس 1"
+    },
+    {
+      "id": "u8yrpf8",
+      "groupId": "g4",
+      "date": "2025-12-11",
+      "topic": "الدرس 2 - علوم",
+      "homework": "واجب الدرس 2"
+    },
+    {
+      "id": "sc7qff1",
+      "groupId": "g4",
+      "date": "2025-12-18",
+      "topic": "الدرس 3 - علوم",
+      "homework": "واجب الدرس 3"
+    },
+    {
+      "id": "uzxjvil",
+      "groupId": "g4",
+      "date": "2025-12-25",
+      "topic": "الدرس 4 - علوم",
+      "homework": "واجب الدرس 4"
+    },
+    {
+      "id": "mqozqgj",
+      "groupId": "g4",
+      "date": "2026-01-04",
+      "topic": "الدرس 1 - علوم",
+      "homework": "واجب الدرس 1"
+    },
+    {
+      "id": "slsbn0q",
+      "groupId": "g4",
+      "date": "2026-01-11",
+      "topic": "الدرس 2 - علوم",
+      "homework": "واجب الدرس 2"
+    },
+    {
+      "id": "vhzqmxk",
+      "groupId": "g4",
+      "date": "2026-01-18",
+      "topic": "الدرس 3 - علوم",
+      "homework": "واجب الدرس 3"
+    },
+    {
+      "id": "9pjmtxp",
+      "groupId": "g4",
+      "date": "2026-01-25",
+      "topic": "الدرس 4 - علوم",
+      "homework": "واجب الدرس 4"
+    },
+    {
+      "id": "mo4brye",
+      "groupId": "g4",
+      "date": "2026-02-04",
+      "topic": "الدرس 1 - علوم",
+      "homework": "واجب الدرس 1"
+    },
+    {
+      "id": "j6hglz2",
+      "groupId": "g4",
+      "date": "2026-02-11",
+      "topic": "الدرس 2 - علوم",
+      "homework": "واجب الدرس 2"
+    },
+    {
+      "id": "w0yh130",
+      "groupId": "g4",
+      "date": "2026-02-18",
+      "topic": "الدرس 3 - علوم",
+      "homework": "واجب الدرس 3"
+    },
+    {
+      "id": "0vd94o3",
+      "groupId": "g4",
+      "date": "2026-02-25",
+      "topic": "الدرس 4 - علوم",
+      "homework": "واجب الدرس 4"
+    }
+  ]
+}
